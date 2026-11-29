@@ -281,13 +281,13 @@
 
   /* ── MODAL DE PROYECTOS ── */
   const projects = {
-    promoml: {
-      kind: 'Promociones masivas · MercadoLibre',
-      name: 'PromoML',
-      desc: 'Lo armé para un cliente que vende en MercadoLibre con más de 2.000 publicaciones. MercadoLibre no le dejaba agrupar productos para sumarlos a una promo, así que cada vez que se adhería a una nueva tenía que elegirlos uno por uno, y se le iban horas. Ahora filtra por categoría, precio o stock, arma el grupo y lo aplica de una sola vez. Antes de tocar un precio muestra una vista previa, y cuando termina una campaña la vuelve a lanzar con un click.',
-      tags: ['+2.000 publicaciones', 'Promos en bloque', 'Vista previa antes de aplicar', 'Campañas clonables'],
-      link: 'https://promo.chardeveloper.com.ar/',
-      images: ['images/promoml/promo1.png', 'images/promoml/promo2.png', 'images/promoml/promo3.png']
+    promora: {
+      kind: 'Promociones en masa · Mercado Libre',
+      name: 'Promora',
+      desc: 'Arrancó como PromoML, una herramienta que armé para un cliente con más de 2.000 publicaciones en Mercado Libre que elegía los productos de cada promo uno por uno. Hoy es Promora, un producto para cualquier vendedor con un catálogo grande. Suma publicaciones a las promos de Mercado Libre en bloque, arma campañas filtrando por título, SKU, categoría, precio o stock, y las clona con fechas nuevas conservando el precio de cada producto. Antes de aplicar, un semáforo de rentabilidad muestra qué productos ganan y cuáles pierden plata con el descuento. Se le pueden poner topes de descuento y precios mínimos, y nada se publica sin que lo confirmes.',
+      tags: ['Promos en bloque', 'Semáforo de rentabilidad', 'Campañas clonables', 'Topes de precio'],
+      link: 'https://promora.com.ar/',
+      images: ['images/promora/promo1.png', 'images/promora/promo2.png', 'images/promora/promo3.png']
     },
     hardex: {
       kind: 'Marketplace · Hardware certificado',
