@@ -2666,6 +2666,11 @@ h2 em {
   color: var(--violet);
 }
 
+.foot-inline {
+  color: var(--violet);
+  font-weight: 600;
+}
+
 .foot-copy {
   grid-column: 1 / -1;
   padding-top: 1.5rem;

@@ -36,7 +36,7 @@
   const waFloat = $('.wa-float');
   const steps = $('#steps');
   const stepItems = $$('.stp');
-  const navLinks = $$('.nav-links a');
+  const navLinks = $$('.nav-links a').filter(a => a.getAttribute('href').startsWith('#'));
   const sections = navLinks.map(a => $(a.getAttribute('href')));
 
   function onScroll() {
@@ -308,6 +308,7 @@
   };
 
   const modal = $('#modal');
+  if (modal) {
   const sTrack = $('#sTrack');
   const sDots = $('#sDots');
   let cur = 0, total = 0, lastFocus = null;
@@ -368,6 +369,7 @@
     if (e.key === 'ArrowLeft') go(cur - 1);
     if (e.key === 'ArrowRight') go(cur + 1);
   });
+  }
 
   /* ── FORMULARIO ── */
   const form = $('#contactForm');
@@ -383,7 +385,7 @@
       const firstBad = required.find(f => !f.value.trim());
       if (firstBad) {
         status.classList.add('err');
-        status.textContent = 'Completá tu nombre, cómo contactarte y qué te está pasando.';
+        status.textContent = form.dataset.err || 'Completá tu nombre, cómo contactarte y qué te está pasando.';
         firstBad.focus();
         return;
       }
@@ -394,9 +396,11 @@
       btn.textContent = 'Enviando…';
 
       const data = new FormData(form);
-      const plataformas = data.getAll('plataformas');
-      data.delete('plataformas');
-      data.append('plataformas', plataformas.length ? plataformas.join(', ') : 'No indicó');
+      new Set($$('input[type="checkbox"]:not(.hp)', form).map(c => c.name)).forEach(name => {
+        const vals = data.getAll(name);
+        data.delete(name);
+        data.append(name, vals.length ? vals.join(', ') : 'No indicó');
+      });
 
       try {
         const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: data });
@@ -404,12 +408,12 @@
         if (!res.ok || !json.success) throw new Error(json.message || 'Error');
         form.innerHTML = `<div class="form-done">
           <div class="big">✓</div>
-          <h3>¡Listo, lo recibí!</h3>
-          <p>En breve te escribo. Si es urgente, mandame un WhatsApp.</p>
+          <h3>¡Listo, lo recibimos!</h3>
+          <p>En breve te escribimos. Si es urgente, mandanos un WhatsApp.</p>
         </div>`;
       } catch (err) {
         status.classList.add('err');
-        status.textContent = 'No se pudo enviar. Probá de nuevo o escribime directo por WhatsApp.';
+        status.textContent = 'No se pudo enviar. Probá de nuevo o escribinos directo por WhatsApp.';
         btn.disabled = false;
         btn.innerHTML = prev;
       }

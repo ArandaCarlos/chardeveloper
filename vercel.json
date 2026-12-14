@@ -1,5 +1,6 @@
 {
   "rewrites": [
-    { "source": "/binanceApi", "destination": "/binanceApi.html" }
+    { "source": "/binanceApi", "destination": "/binanceApi.html" },
+    { "source": "/ecommerce", "destination": "/ecommerce.html" }
   ]
 }
