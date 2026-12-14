@@ -219,13 +219,13 @@ em {
 }
 
 .btn-wa {
-  background: #25d366;
+  background: #168447;
   color: #fff;
   box-shadow: 0 10px 28px -10px rgba(37, 211, 102, .7);
 }
 
 .btn-wa:hover {
-  background: #1fbe5b;
+  background: #12733d;
 }
 
 .arr {
@@ -2667,7 +2667,7 @@ h2 em {
 }
 
 .foot-inline {
-  color: var(--violet);
+  color: var(--blue);
   font-weight: 600;
 }
 
