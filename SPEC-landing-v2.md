@@ -531,17 +531,17 @@ Pruebo todo local con un servidor estático. **Puedo hacer un deploy de preview 
 
 ---
 
-## 8. Decisiones que necesito de vos
+## 8. Decisiones (aprobadas el 2026-12-14)
 
-1. **H1:** A, B o C (recomiendo A).
-2. **Orden de secciones:** ¿te sirven los dos cambios (integraciones arriba; "Quién" antes de ecommerce)?
-3. **Stack:** ¿confirmás seguir en HTML/CSS/JS sin framework ni librerías?
-4. **Niveles:** ¿arranca en N0 o en N2?
-5. **Caso real sin métricas:** ¿ocultar la fila o mostrar placeholders?
-6. **"Quién está detrás":** ¿tercera persona o primera persona firmada por Carlos?
-7. **`/ecommerce`:** ¿el copy también pasa a plural, o queda en singular como está?
+1. **H1:** A, "Lo repetitivo lo hace un agente. Lo importante *lo decidís vos.*"
+2. **Orden de secciones:** aprobado con los dos cambios.
+3. **Stack:** HTML/CSS/JS sin framework ni librerías.
+4. **Niveles:** arranca en N0.
+5. **Caso real sin métricas:** en la rama y el preview se ven los placeholders; si al pasar a producción siguen faltando, se oculta la fila (`#caseMetrics`).
+6. **"Quién está detrás":** en tercera persona.
+7. **`/ecommerce`:** copy en plural.
 
----
+Ajuste de implementación: la itálica serif quedó en 3 títulos (hero, Confianza y Contacto), no en Niveles, para respetar la regla de marca de 2–3 como máximo.
 
 ## 9. Lista de [TODO Carlos]
 

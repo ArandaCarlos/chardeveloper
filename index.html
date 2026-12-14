@@ -5,32 +5,37 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Asistentes y automatizaciones para negocios que venden online en Tienda Nube, Shopify, WooCommerce y MercadoLibre: respuestas a compradores, carritos recuperados, stock sincronizado y un agente que te cuenta cómo viene tu negocio.">
-  <title>char.developer — Para negocios que venden online</title>
+    content="Acompañamos a empresas que trabajan con mails, Excel y papeles a digitalizar sus procesos y delegar en agentes de IA lo repetitivo, con trazabilidad, permisos por rol y aprobación humana.">
+  <title>char.developer — Agentes de IA para empresas, con control en cada paso</title>
 
-  <meta property="og:title" content="char.developer — Para negocios que venden online">
+  <meta property="og:title" content="Lo repetitivo lo hace un agente. Lo importante lo decidís vos.">
   <meta property="og:description"
-    content="Resuelvo lo que te come tiempo o te cuesta ventas: preguntas sin responder, carritos abandonados, stock desincronizado y más.">
+    content="Digitalizamos los procesos de tu empresa y ponemos agentes de IA a trabajar, con visibilidad, control y seguridad en cada paso.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.chardeveloper.com.ar/">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:image" content="https://www.chardeveloper.com.ar/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://www.chardeveloper.com.ar/">
-  <meta property="og:image" content="images/og-image.jpg">
   <meta name="theme-color" content="#ffffff">
 
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="/css/styles.css">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "char.developer",
-    "description": "Asistentes y automatizaciones para negocios que venden online: Tienda Nube, Shopify, WooCommerce y MercadoLibre.",
+    "description": "Digitalización de procesos y agentes de IA para empresas, con trazabilidad, permisos por rol y aprobación humana.",
+    "serviceType": ["Digitalización de procesos", "Agentes de IA", "Automatización"],
     "founder": { "@type": "Person", "name": "Carlos Aranda" },
     "areaServed": "AR",
     "url": "https://www.chardeveloper.com.ar/",
@@ -43,6 +48,24 @@
   <div class="progress" id="progress"></div>
   <div class="noise" aria-hidden="true"></div>
 
+  <!-- Íconos de línea reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z" /><path d="M9 8h6M9 12h6M9 16h3" /></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 20h18" /><path d="M6 16v-4M11 16V7M16 16v-6M21 16v-9" /></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7" /></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" /></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" /><path d="m9 12 2 2 4-4" /></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" /></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3" /><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5" /><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" /></symbol>
+    <symbol id="i-loop" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16" /><path d="M3 21v-5h5" /></symbol>
+    <symbol id="i-steps" viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4V8h4" /></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" /></symbol>
+  </svg>
+
   <!-- ── NAV ── -->
   <header class="nav" id="nav">
     <div class="nav-in">
@@ -51,22 +74,26 @@
       </a>
       <nav class="nav-links" aria-label="Principal">
         <a href="#problemas">Problemas</a>
-        <a href="#soluciones">Soluciones</a>
-        <a href="#agente">Agente</a>
-        <a href="#en-publico">En público</a>
+        <a href="#niveles">Niveles</a>
+        <a href="#que-hacemos">Qué hacemos</a>
+        <a href="#confianza">Confianza</a>
+        <a href="#metodo">Método</a>
+        <a href="/ecommerce">Ecommerce</a>
         <a href="#preguntas">Preguntas</a>
       </nav>
       <a href="#contacto" class="btn btn-sm btn-primary nav-cta">Hablemos</a>
-      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mob">
         <span></span><span></span>
       </button>
     </div>
   </header>
   <div class="mob" id="mob">
     <a href="#problemas">Problemas</a>
-    <a href="#soluciones">Soluciones</a>
-    <a href="#agente">Agente</a>
-    <a href="#en-publico">En público</a>
+    <a href="#niveles">Niveles</a>
+    <a href="#que-hacemos">Qué hacemos</a>
+    <a href="#confianza">Confianza</a>
+    <a href="#metodo">Método</a>
+    <a href="/ecommerce">Ecommerce</a>
     <a href="#preguntas">Preguntas</a>
     <a href="#contacto" class="btn btn-primary">Hablemos</a>
   </div>
@@ -74,7 +101,7 @@
   <main id="top">
 
     <!-- ── HERO ── -->
-    <section class="hero">
+    <section class="hero hero-v2">
       <div class="aurora" aria-hidden="true">
         <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
       </div>
@@ -82,118 +109,129 @@
 
       <div class="wrap hero-in">
         <div class="hero-copy">
-          <a href="#en-publico" class="pill rv">
+          <a href="#niveles" class="pill rv">
             <span class="pulse"></span>
-            Construyendo en público para tiendas online
+            Agentes de IA para empresas que crecen
             <span class="pill-arrow">→</span>
           </a>
           <h1 class="hero-title split">
-            Tu negocio ya vende online. Lo que lo frena puede <em>andar solo.</em>
+            Lo repetitivo lo hace un agente. Lo importante <em>lo decidís vos.</em>
           </h1>
           <p class="hero-sub rv d2">
-            Preguntas sin responder, carritos que nadie recupera, stock que no coincide entre canales.
-            Construyo asistentes y automatizaciones para <strong>Tienda Nube, Shopify, WooCommerce y
-              MercadoLibre</strong> que se ocupan de eso, así vos te dedicás a lo que más te gusta: vender.
+            Acompañamos a empresas que todavía trabajan con <strong>mails, Excel y papeles</strong> a digitalizar
+            sus procesos y a poner agentes de IA a trabajar, con trazabilidad y control humano en cada paso.
           </p>
           <div class="hero-ctas rv d3">
-            <a href="#contacto" class="btn btn-primary btn-lg magnetic">
-              Charlemos de tu tienda <span class="arr">→</span>
+            <a href="https://cal.com/char.developer/15min" class="btn btn-primary btn-lg magnetic" target="_blank"
+              rel="noopener">
+              Agendá un diagnóstico <span class="arr">→</span>
             </a>
-            <a href="#agente" class="btn btn-ghost btn-lg">
-              <span class="play"><svg viewBox="0 0 24 24" width="12" height="12">
-                  <path d="M7 4l13 8-13 8z" fill="currentColor" />
-                </svg></span>
-              Ver el agente en acción
+            <a href="#niveles" class="btn btn-ghost btn-lg">
+              <span class="play"><svg class="i" width="12" height="12"><use href="#i-steps" /></svg></span>
+              ¿En qué nivel está tu empresa?
             </a>
           </div>
           <div class="hero-trust rv d4">
-            <img src="images/carlos.jpg" alt="" width="36" height="36">
-            <p>Hola, soy <strong>Carlos</strong>. Hace más de 6 años conecto sistemas para Oracle y retailers
-                internacionales. Ahora te acompaño a vos, de principio a fin.</p>
+            <img src="/images/carlos.jpg" alt="" width="36" height="36">
+            <p>Soy <strong>Carlos</strong>, fundador. Hace más de 6 años integramos sistemas para Oracle y retailers
+              internacionales. Hoy ponemos esa ingeniería al servicio de tu operación.</p>
           </div>
         </div>
 
-        <!-- Panel en vivo -->
+        <!-- Oficina de agentes -->
         <div class="hero-visual rv d2" id="heroVisual">
-          <div class="panel tilt" id="tilt">
+          <div class="panel office tilt" id="tilt" role="img"
+            aria-label="Ejemplo ilustrativo: cuatro agentes trabajan en una empresa ficticia. Leen mails, arman carpetas de operación, preparan pagos que una persona aprueba y actualizan el tablero de dirección. Cada acción queda en un registro.">
             <div class="panel-glow" aria-hidden="true"></div>
             <div class="panel-head">
-              <div class="panel-title">
-                <span class="live-dot"></span> Tu tienda, hoy
+              <div class="panel-title"><span class="live-dot"></span> Operación en vivo</div>
+              <div class="office-co"><span>Importadora del Sur</span><time id="officeClock">14:32</time></div>
+            </div>
+
+            <div class="office-grid" aria-hidden="true">
+              <div class="agents">
+                <article class="agent" data-agent="mail">
+                  <div class="agent-top"><span class="agent-ico"><svg class="i"><use href="#i-mail" /></svg></span>
+                    <strong>Lector de mails</strong></div>
+                  <div class="agent-st"><i class="dot"></i><span class="agent-txt">leyendo 3 mails</span></div>
+                  <div class="agent-bar"><i style="width:60%"></i></div>
+                </article>
+                <article class="agent" data-agent="docs">
+                  <div class="agent-top"><span class="agent-ico"><svg class="i"><use href="#i-folder" /></svg></span>
+                    <strong>Documentación</strong></div>
+                  <div class="agent-st"><i class="dot"></i><span class="agent-txt">armando carpeta de operación
+                      #214</span></div>
+                  <div class="agent-bar"><i style="width:57%"></i></div>
+                </article>
+                <article class="agent" data-agent="pay">
+                  <div class="agent-top"><span class="agent-ico"><svg class="i"><use href="#i-receipt" /></svg></span>
+                    <strong>Gastos y pagos</strong></div>
+                  <div class="agent-st"><i class="dot"></i><span class="agent-txt">validando 2 comprobantes</span></div>
+                  <div class="agent-bar"><i style="width:40%"></i></div>
+                </article>
+                <article class="agent" data-agent="board">
+                  <div class="agent-top"><span class="agent-ico"><svg class="i"><use href="#i-chart" /></svg></span>
+                    <strong>Tablero de dirección</strong></div>
+                  <div class="agent-st"><i class="dot"></i><span class="agent-txt">actualizado hace 1 min</span></div>
+                  <div class="agent-bar"><i style="width:100%"></i></div>
+                </article>
               </div>
-              <div class="panel-chips">
-                <span>Tienda Nube</span><span>MercadoLibre</span><span>WhatsApp</span>
+
+              <div class="log">
+                <div class="log-h"><span>Registro</span><svg class="i"><use href="#i-lock" /></svg></div>
+                <ul class="log-list" id="officeLog">
+                  <li data-a="mail"><time>14:32</time><span><b>Lector de mails</b> leyó la factura A-0098</span></li>
+                  <li data-a="docs"><time>14:31</time><span><b>Documentación</b> archivó el B/L en la #214</span></li>
+                  <li data-a="pay"><time>14:30</time><span><b>Gastos y pagos</b> validó un ticket de Martín</span></li>
+                  <li data-a="board"><time>14:29</time><span><b>Tablero</b> sumó 3 cobros del banco</span></li>
+                </ul>
               </div>
             </div>
-            <div class="panel-kpis">
-              <div class="kpi">
-                <span class="kpi-l">Ventas</span>
-                <span class="kpi-n" data-count="38" data-prefix="">0</span>
-                <span class="kpi-d up">+12%</span>
-              </div>
-              <div class="kpi">
-                <span class="kpi-l">Respondidas solas</span>
-                <span class="kpi-n" data-count="94" data-suffix="%">0</span>
-                <span class="kpi-d">de 71 preguntas</span>
-              </div>
-              <div class="kpi">
-                <span class="kpi-l">Carritos recuperados</span>
-                <span class="kpi-n" data-count="7">0</span>
-                <span class="kpi-d up">$418.200</span>
-              </div>
-            </div>
-            <svg class="spark" viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true">
-              <defs>
-                <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#7b4dff" stop-opacity=".35" />
-                  <stop offset="1" stop-color="#7b4dff" stop-opacity="0" />
-                </linearGradient>
-              </defs>
-              <path class="spark-area"
-                d="M0 72 C30 70 45 58 70 60 S115 44 140 50 S185 30 210 36 S255 20 280 28 S330 12 355 16 S390 6 400 8 L400 90 L0 90Z"
-                fill="url(#sparkFill)" />
-              <path class="spark-line"
-                d="M0 72 C30 70 45 58 70 60 S115 44 140 50 S185 30 210 36 S255 20 280 28 S330 12 355 16 S390 6 400 8"
-                fill="none" stroke="#7b4dff" stroke-width="2" />
-            </svg>
-            <ul class="feed" id="feed" aria-live="off"></ul>
-            <div class="panel-foot">Ejemplo ilustrativo</div>
+            <div class="panel-foot">Ejemplo ilustrativo · datos de una empresa ficticia</div>
           </div>
 
-          <div class="float-card fc1">
-            <span class="fc-ico ok">✓</span>
-            <div><strong>Pregunta respondida</strong><span>MercadoLibre · 11 s</span></div>
-          </div>
-          <div class="float-card fc2">
-            <span class="fc-ico sync">⇄</span>
-            <div><strong>Stock sincronizado</strong><span>3 canales · al instante</span></div>
+          <div class="approve-card" id="approveCard" aria-hidden="true">
+            <div class="ap-h">
+              <span class="ap-ico"><svg class="i"><use href="#i-receipt" /></svg></span>
+              <div><strong>Orden de pago propuesta</strong><span>#OP-1182 · $ 1.240.000 · Transportes Andinos</span>
+              </div>
+            </div>
+            <div class="ap-actions">
+              <span class="ap-btn no">Rechazar</span>
+              <span class="ap-btn yes">Aprobar</span>
+            </div>
+            <div class="ap-done"><svg class="i"><use href="#i-check" /></svg> Aprobado por Ana · Administración</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ── PLATAFORMAS ── -->
-    <section class="logos" aria-label="Plataformas con las que trabajo">
-      <p class="logos-t">Trabajo con lo que ya usás. No tenés que cambiar nada.</p>
+    <!-- ── INTEGRACIONES ── -->
+    <section class="logos" aria-label="Herramientas con las que trabajamos">
+      <p class="logos-t">Trabajamos con lo que ya usás. No hace falta cambiar de sistema.</p>
       <div class="marquee">
         <div class="marquee-track">
-          <span class="lg"><i style="--c:#2c7df0"></i>Tienda Nube</span>
-          <span class="lg"><i style="--c:#95bf47"></i>Shopify</span>
-          <span class="lg"><i style="--c:#ffe600"></i>MercadoLibre</span>
-          <span class="lg"><i style="--c:#9b5c8f"></i>WooCommerce</span>
-          <span class="lg"><i style="--c:#00b1ea"></i>Mercado Pago</span>
+          <span class="lg"><i style="--c:#0a64c8"></i>Outlook</span>
+          <span class="lg"><i style="--c:#ea4335"></i>Gmail</span>
+          <span class="lg"><i style="--c:#0f78d4"></i>OneDrive</span>
+          <span class="lg"><i style="--c:#1fa463"></i>Google Drive</span>
           <span class="lg"><i style="--c:#25d366"></i>WhatsApp</span>
-          <span class="lg"><i style="--c:#e1306c"></i>Instagram</span>
+          <span class="lg"><i style="--c:#1d6f42"></i>Excel</span>
           <span class="lg"><i style="--c:#34a853"></i>Google Sheets</span>
+          <span class="lg"><i style="--c:#2a5caa"></i>ARCA</span>
+          <span class="lg"><i style="--c:#7b4dff"></i>Bancos</span>
+          <span class="lg"><i style="--c:#f2622a"></i>Tu ERP</span>
           <!-- duplicado para el loop -->
-          <span class="lg" aria-hidden="true"><i style="--c:#2c7df0"></i>Tienda Nube</span>
-          <span class="lg" aria-hidden="true"><i style="--c:#95bf47"></i>Shopify</span>
-          <span class="lg" aria-hidden="true"><i style="--c:#ffe600"></i>MercadoLibre</span>
-          <span class="lg" aria-hidden="true"><i style="--c:#9b5c8f"></i>WooCommerce</span>
-          <span class="lg" aria-hidden="true"><i style="--c:#00b1ea"></i>Mercado Pago</span>
+          <span class="lg" aria-hidden="true"><i style="--c:#0a64c8"></i>Outlook</span>
+          <span class="lg" aria-hidden="true"><i style="--c:#ea4335"></i>Gmail</span>
+          <span class="lg" aria-hidden="true"><i style="--c:#0f78d4"></i>OneDrive</span>
+          <span class="lg" aria-hidden="true"><i style="--c:#1fa463"></i>Google Drive</span>
           <span class="lg" aria-hidden="true"><i style="--c:#25d366"></i>WhatsApp</span>
-          <span class="lg" aria-hidden="true"><i style="--c:#e1306c"></i>Instagram</span>
+          <span class="lg" aria-hidden="true"><i style="--c:#1d6f42"></i>Excel</span>
           <span class="lg" aria-hidden="true"><i style="--c:#34a853"></i>Google Sheets</span>
+          <span class="lg" aria-hidden="true"><i style="--c:#2a5caa"></i>ARCA</span>
+          <span class="lg" aria-hidden="true"><i style="--c:#7b4dff"></i>Bancos</span>
+          <span class="lg" aria-hidden="true"><i style="--c:#f2622a"></i>Tu ERP</span>
         </div>
       </div>
     </section>
@@ -203,369 +241,566 @@
       <div class="wrap">
         <div class="sec-head">
           <span class="eyebrow rv">¿Te suena alguna?</span>
-          <h2 class="rv">Lo que pasa en casi todos los negocios que venden online.</h2>
-          <p class="sec-sub rv d1">Nadie lo está haciendo mal. El día tiene 24 horas y la operación
-            crece más rápido que el equipo. Pasa en todos lados, y tiene solución.</p>
+          <h2 class="rv">Así trabajan hoy la mayoría de las empresas que crecen.</h2>
+          <p class="sec-sub rv d1">Nadie lo está haciendo mal. La empresa creció más rápido que sus herramientas, y lo
+            que antes alcanzaba con un mail y una planilla hoy pide otra cosa. Tiene solución, y se puede hacer de a
+            poco.</p>
         </div>
 
-        <div class="prob-grid">
+        <div class="prob-grid auto-fix">
           <article class="prob spot rv">
             <span class="prob-n">01</span>
-            <h3>Preguntas que quedan sin responder</h3>
-            <p>En MercadoLibre el que contesta primero suele llevarse la venta. Y las preguntas llegan a las 23:40
-              también.</p>
-            <span class="prob-fix">→ Respuestas automáticas, a cualquier hora</span>
+            <h3>Documentos repartidos entre mails</h3>
+            <p>La factura está en un mail, el despacho en otro y la constancia en el escritorio de alguien. Armar una
+              carpeta lleva una mañana.</p>
+            <span class="prob-fix">→ Carpetas que se arman solas</span>
           </article>
           <article class="prob spot rv d1">
             <span class="prob-n">02</span>
-            <h3>Carritos abandonados</h3>
-            <p>Alguien eligió, llegó hasta el final y se fue. Muchas veces solo necesitaba un recordatorio a tiempo.
-            </p>
-            <span class="prob-fix">→ Recuperación automática de carritos</span>
+            <h3>El Excel que entiende una sola persona</h3>
+            <p>Funciona muy bien… mientras esa persona esté. Si se toma vacaciones, el proceso se frena.</p>
+            <span class="prob-fix">→ La información, en un sistema de todos</span>
           </article>
           <article class="prob spot rv d2">
             <span class="prob-n">03</span>
-            <h3>Stock que no coincide</h3>
-            <p>Se vendió en MercadoLibre algo que ya se había vendido en la tienda. Cancelación, reclamo y
-              reputación en juego.</p>
-            <span class="prob-fix">→ Stock sincronizado entre canales</span>
+            <h3>Gastos y pagos aprobados por WhatsApp</h3>
+            <p>“Dale, pagalo.” El OK existe, pero después nadie encuentra quién aprobó qué ni cuándo.</p>
+            <span class="prob-fix">→ Circuito de aprobación con registro</span>
           </article>
           <article class="prob spot rv d3">
             <span class="prob-n">04</span>
-            <h3>Promos armadas a mano</h3>
-            <p>Cambiar precios producto por producto para un Hot Sale es una tarde entera. Y deshacerlo, otra.</p>
-            <span class="prob-fix">→ Campañas aplicadas en un paso</span>
+            <h3>El estado del negocio, a fin de mes</h3>
+            <p>Para saber cómo viene el mes hay que pedirle números a tres personas y esperar.</p>
+            <span class="prob-fix">→ Un tablero de dirección, al día</span>
           </article>
           <article class="prob spot rv">
             <span class="prob-n">05</span>
-            <h3>“¿Dónde está mi pedido?”</h3>
-            <p>La misma pregunta veinte veces por día, cuando la respuesta ya está en el sistema de envíos.</p>
-            <span class="prob-fix">→ Seguimiento que avisa solo</span>
+            <h3>“Probamos con ChatGPT, pero…”</h3>
+            <p>Ayudó en algo puntual, pero cada uno lo usa a su manera y no queda registro de qué se hizo.</p>
+            <span class="prob-fix">→ IA integrada a tus procesos, con trazabilidad</span>
           </article>
           <article class="prob spot rv d1">
             <span class="prob-n">06</span>
-            <h3>Clientes que compraron una vez</h3>
-            <p>Ya confiaron en vos, les gustó, y nadie les volvió a escribir.</p>
-            <span class="prob-fix">→ Postventa que los trae de vuelta</span>
+            <h3>Fotos y comprobantes que llegan por chat</h3>
+            <p>Tickets, remitos y consultas por WhatsApp que alguien tiene que pasar a mano.</p>
+            <span class="prob-fix">→ Lo que entra por mensaje, va directo al sistema</span>
           </article>
           <article class="prob spot rv d2">
             <span class="prob-n">07</span>
-            <h3>Datos en cinco pantallas</h3>
-            <p>Para saber cómo viene la semana hay que abrir la tienda, MercadoLibre, Mercado Pago y una planilla.
-            </p>
-            <span class="prob-fix">→ Un agente que te lo cuenta</span>
+            <h3>El equipo, en tareas que no le gustan</h3>
+            <p>Gente valiosa copiando datos de un lado a otro en vez de atender clientes o pensar mejoras.</p>
+            <span class="prob-fix">→ Lo repetitivo, para un agente</span>
           </article>
           <a href="#contacto" class="prob prob-cta spot rv d3">
             <span class="prob-n">08</span>
             <h3>¿Te pasa otra cosa?</h3>
-            <p>Si te come tiempo o te cuesta ventas, probablemente se pueda resolver. Contame.</p>
+            <p>Si es repetitivo y se hace a mano, probablemente se pueda delegar. Contanos.</p>
             <span class="prob-cta-btn">Hablemos <span>→</span></span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- ── SOLUCIONES ── -->
-    <section id="soluciones" class="sec sec-alt">
+    <!-- ── NIVELES ── -->
+    <section id="niveles" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head center">
+          <span class="eyebrow rv">Niveles de autonomía</span>
+          <h2 class="rv">¿En qué nivel está tu empresa?</h2>
+          <p class="sec-sub rv d1">No hace falta saltar de golpe. Cada nivel suma control y le saca trabajo repetitivo
+            al equipo. Elegí uno y mirá cómo cambia el día a día con una tarea de todos los días: la factura de un
+            proveedor.</p>
+        </div>
+
+        <div class="lvl rv d1" id="lvl">
+          <div class="lvl-tabs" role="tablist" aria-label="Niveles de autonomía">
+            <button role="tab" id="lvl-t0" aria-controls="lvl-p0" aria-selected="true" tabindex="0" class="on"><b>N0</b><span>Todo a mano</span></button>
+            <button role="tab" id="lvl-t1" aria-controls="lvl-p1" aria-selected="false" tabindex="-1"><b>N1</b><span>Todo en un lugar</span></button>
+            <button role="tab" id="lvl-t2" aria-controls="lvl-p2" aria-selected="false" tabindex="-1"><b>N2</b><span>El sistema hace, una persona revisa</span></button>
+            <button role="tab" id="lvl-t3" aria-controls="lvl-p3" aria-selected="false" tabindex="-1"><b>N3</b><span>Un agente ejecuta, con confirmación</span></button>
+            <button role="tab" id="lvl-t4" aria-controls="lvl-p4" aria-selected="false" tabindex="-1"><b>N4</b><span>Solo las excepciones</span></button>
+            <div class="lvl-track" aria-hidden="true"><i id="lvlFill"></i></div>
+          </div>
+
+          <div class="lvl-panels">
+            <!-- N0 -->
+            <div class="lvl-p on is-play" role="tabpanel" id="lvl-p0" aria-labelledby="lvl-t0" tabindex="0">
+              <div class="lvl-copy">
+                <span class="lvl-k">Nivel 0</span>
+                <h3>Todo a mano</h3>
+                <p>Mails, Excel y papeles. La información vive en la cabeza y en la casilla de cada persona.</p>
+                <span class="lvl-day">Cómo es un día</span>
+                <ul>
+                  <li>Buscás el mail para encontrar el adjunto</li>
+                  <li>Copiás los datos a la planilla, uno por uno</li>
+                  <li>Preguntás por chat si la factura ya se pagó</li>
+                </ul>
+              </div>
+              <div class="lvl-scene s0" aria-hidden="true">
+                <div class="sc-mail"><svg class="i"><use href="#i-mail" /></svg>
+                  <div><b>Transportes Andinos</b><small>Factura marzo.pdf · 1 adjunto</small></div>
+                </div>
+                <div class="sc-sheet">
+                  <div class="sh-row sh-h"><span>Proveedor</span><span>Monto</span><span>Pagada</span></div>
+                  <div class="sh-row"><span>Logística Río</span><span>$ 310.000</span><span>sí</span></div>
+                  <div class="sh-row sh-new"><span><i>Transportes Andinos</i></span><span><i>$ 1.240.000</i></span><span><i>?</i></span></div>
+                </div>
+                <div class="sc-note">“¿Alguien sabe si ya se pagó la de Andinos?”</div>
+              </div>
+            </div>
+            <!-- N1 -->
+            <div class="lvl-p" role="tabpanel" id="lvl-p1" aria-labelledby="lvl-t1" tabindex="0" hidden>
+              <div class="lvl-copy">
+                <span class="lvl-k">Nivel 1</span>
+                <h3>Todo en un lugar</h3>
+                <p>Todo centralizado en una base de datos, con historial. Se sabe qué pasó, cuándo y quién lo hizo.</p>
+                <span class="lvl-day">Cómo es un día</span>
+                <ul>
+                  <li>Todo se carga en un solo lugar</li>
+                  <li>Cada cambio queda con nombre y hora</li>
+                  <li>Cualquiera del equipo encuentra lo que busca</li>
+                </ul>
+              </div>
+              <div class="lvl-scene s1" aria-hidden="true">
+                <div class="sc-list">
+                  <div class="sl-h"><svg class="i"><use href="#i-db" /></svg> Facturas de proveedores</div>
+                  <div class="sl-row sl-new"><span>A-0098 · Transportes Andinos</span><b>$ 1.240.000</b><em class="st st-wait">pendiente</em></div>
+                  <div class="sl-row"><span>A-0097 · Logística Río</span><b>$ 310.000</b><em class="st st-ok">pagada</em></div>
+                  <div class="sl-row"><span>B-1203 · Embalajes Sur</span><b>$ 88.400</b><em class="st st-ok">pagada</em></div>
+                </div>
+                <div class="sc-hist"><svg class="i"><use href="#i-user" /></svg> Cargada por <b>Lucía</b> · hoy 14:02</div>
+              </div>
+            </div>
+            <!-- N2 -->
+            <div class="lvl-p" role="tabpanel" id="lvl-p2" aria-labelledby="lvl-t2" tabindex="0" hidden>
+              <div class="lvl-copy">
+                <span class="lvl-k">Nivel 2</span>
+                <h3>El sistema hace, una persona revisa</h3>
+                <p>El sistema lee, carga y arma. Una persona revisa todo antes de que siga.</p>
+                <span class="lvl-day">Cómo es un día</span>
+                <ul>
+                  <li>El sistema lee la factura y completa los datos</li>
+                  <li>Una persona revisa y confirma</li>
+                  <li>Nadie vuelve a tipear lo que ya está escrito</li>
+                </ul>
+              </div>
+              <div class="lvl-scene s2" aria-hidden="true">
+                <div class="sc-doc">
+                  <div class="sd-scan"></div>
+                  <div class="sd-f"><span>Proveedor</span><b>Transportes Andinos</b></div>
+                  <div class="sd-f"><span>CUIT</span><b>30-71234567-8</b></div>
+                  <div class="sd-f"><span>Monto</span><b>$ 1.240.000</b></div>
+                  <div class="sd-f"><span>Vence</span><b>15/04</b></div>
+                </div>
+                <div class="sc-review">
+                  <span class="rv-badge">Para revisar</span>
+                  <span class="rv-ok"><svg class="i"><use href="#i-check" /></svg> Revisada por Lucía</span>
+                </div>
+              </div>
+            </div>
+            <!-- N3 -->
+            <div class="lvl-p" role="tabpanel" id="lvl-p3" aria-labelledby="lvl-t3" tabindex="0" hidden>
+              <div class="lvl-copy">
+                <span class="lvl-k">Nivel 3</span>
+                <h3>Un agente ejecuta, con confirmación</h3>
+                <p>Un agente hace las acciones. Según el rol de cada persona, algunas necesitan su confirmación.</p>
+                <span class="lvl-day">Cómo es un día</span>
+                <ul>
+                  <li>El agente registra la factura y propone el pago</li>
+                  <li>Quien tiene el rol, aprueba con un clic</li>
+                  <li>Cada acción queda en el registro</li>
+                </ul>
+              </div>
+              <div class="lvl-scene s3" aria-hidden="true">
+                <div class="sc-bot"><span class="sb-av">ag</span>
+                  <p>Registré la factura A-0098 de Transportes Andinos. ¿Programo el pago de <b>$ 1.240.000</b> para
+                    el 15/04?</p>
+                </div>
+                <div class="sc-ask">
+                  <span class="sa-who">Necesita aprobación de <b>Administración</b></span>
+                  <div class="sa-btns"><span class="sa-no">Rechazar</span><span class="sa-yes">Aprobar</span></div>
+                </div>
+                <div class="sc-logline"><svg class="i"><use href="#i-lock" /></svg> 14:06 · Aprobado por Ana · pago
+                  programado</div>
+              </div>
+            </div>
+            <!-- N4 -->
+            <div class="lvl-p" role="tabpanel" id="lvl-p4" aria-labelledby="lvl-t4" tabindex="0" hidden>
+              <div class="lvl-copy">
+                <span class="lvl-k">Nivel 4</span>
+                <h3>Solo las excepciones</h3>
+                <p>Lo de siempre sale solo. La persona solo ve lo que se sale de lo normal.</p>
+                <span class="lvl-day">Cómo es un día</span>
+                <ul>
+                  <li>Lo habitual se procesa solo, con su registro</li>
+                  <li>Te llegan solo las excepciones</li>
+                  <li>Tu equipo se dedica a lo que necesita criterio</li>
+                </ul>
+              </div>
+              <div class="lvl-scene s4" aria-hidden="true">
+                <div class="sc-dots">
+                  <span class="sh">Facturas de hoy</span>
+                  <div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i></i><i></i><i></i><i></i></div>
+                  <span class="dots-k"><b>11</b> procesadas solas · <b class="amb">1</b> para revisar</span>
+                </div>
+                <div class="sc-exc"><b>Embalajes Sur · $ 412.000</b>El monto es 40% mayor al habitual. Te la
+                  dejamos para revisar.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lvl-foot">
+          <div class="lvl-cta rv">
+            <h3>Te ayudamos a subir de nivel, paso a paso.</h3>
+            <p>Empezamos por un proceso y lo llevamos hasta el nivel que tenga sentido para tu empresa. Ni más, ni
+              menos.</p>
+            <a href="https://cal.com/char.developer/15min" class="btn btn-primary" target="_blank" rel="noopener">Agendá
+              un diagnóstico <span class="arr">→</span></a>
+          </div>
+          <div class="yt rv d1" data-yt="" data-title="Niveles de autonomía, explicados">
+            <span class="yt-play"><svg class="i"><use href="#i-play" /></svg></span>
+            <span class="yt-t">Niveles de autonomía, explicados en video</span>
+            <span class="todo">[TODO Carlos: link al video de niveles]</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── QUÉ HACEMOS ── -->
+    <section id="que-hacemos" class="sec">
       <div class="wrap">
         <div class="sec-head">
-          <span class="eyebrow rv">Soluciones</span>
-          <h2 class="rv">Cada problema, resuelto con algo que funciona solo.</h2>
-          <p class="sec-sub rv d1">No vendo un paquete cerrado. Arranco por lo que más te duele y lo
-            conecto con lo que ya usás.</p>
+          <span class="eyebrow rv">Qué hacemos</span>
+          <h2 class="rv">Procesos que se ordenan, y agentes que trabajan dentro de ellos.</h2>
+          <p class="sec-sub rv d1">No vendemos un paquete cerrado. Empezamos por el proceso que más tiempo le lleva a
+            tu equipo y lo conectamos con lo que ya usan.</p>
         </div>
 
         <div class="bento">
-          <!-- Respuestas -->
-          <article class="card spot span-2 rv">
+          <!-- Control documental -->
+          <article class="card spot span-2 wide-viz rv">
             <div class="card-copy">
-              <span class="tag">Atención</span>
-              <h3>Respuestas a compradores, en segundos</h3>
-              <p>Un asistente que conoce tus productos, tu stock y tus envíos. Responde en MercadoLibre, WhatsApp e
-                Instagram con tu tono. Si no sabe algo, no inventa: se lo pasa a una persona.</p>
+              <span class="tag">Control documental</span>
+              <h3>Cada documento, en la carpeta de su operación</h3>
+              <p>Leemos los mails y sus adjuntos, ordenamos cada documento en la carpeta de su operación y te
+                mostramos qué falta en un tablero verde y rojo.</p>
             </div>
-            <div class="viz viz-qa" aria-hidden="true">
-              <div class="qa-q">
-                <span class="qa-who">Comprador · 23:41</span>
-                ¿Tenés la campera en talle L? ¿Llega antes del viernes?
+            <div class="viz viz-doc loop" aria-hidden="true">
+              <div class="vd-mail"><svg class="i"><use href="#i-mail" /></svg><span><b>Despachante</b> · Docs
+                  operación #214</span><em>3 adjuntos</em></div>
+              <div class="vd-fly">BL_214.pdf</div>
+              <div class="vd-folder">
+                <div class="vd-h"><svg class="i"><use href="#i-folder" /></svg> Operación #214 <span class="vd-cnt"><span class="n"><i>3</i><i>4</i></span> de 4</span></div>
+                <div class="vd-r ok"><span>Factura comercial</span><i></i></div>
+                <div class="vd-r ok"><span>Packing list</span><i></i></div>
+                <div class="vd-r flip"><span>Conocimiento de embarque (B/L)</span><i></i></div>
+                <div class="vd-r ok"><span>Certificado de origen</span><i></i></div>
               </div>
-              <div class="qa-a">
-                <span class="qa-who">Tu tienda · 23:41</span>
-                ¡Hola! Sí, nos quedan 4 en talle L. Si comprás hoy, con Envío Flex te llega el jueves.
-                <span class="qa-time">Respondida en 9 s</span>
-              </div>
+              <span class="viz-label">Ejemplo ilustrativo</span>
             </div>
           </article>
 
-          <!-- Carritos -->
+          <!-- Gastos y pagos -->
           <article class="card spot rv d1">
             <div class="card-copy">
-              <span class="tag">Ventas</span>
-              <h3>Carritos recuperados</h3>
-              <p>Un recordatorio amable en el momento justo, por mail o WhatsApp. Sin insistir de más.</p>
+              <span class="tag">Gastos y pagos</span>
+              <h3>Un solo circuito, de la carga al pago</h3>
+              <p>Carga, validación, aprobación y orden de pago. Cada OK queda registrado.</p>
             </div>
-            <div class="viz viz-cart" aria-hidden="true">
-              <div class="step"><i></i><span>Abandonó el carrito</span><b>14:02</b></div>
-              <div class="step"><i></i><span>Recordatorio por WhatsApp</span><b>15:02</b></div>
-              <div class="step done"><i></i><span>Compró · $52.900</span><b>15:38</b></div>
+            <div class="viz viz-pay loop" aria-hidden="true">
+              <div class="step done"><i></i><span>Cargado por Martín</span><b>09:12</b></div>
+              <div class="step done"><i></i><span>Validado contra la factura</span><b>09:13</b></div>
+              <div class="step done"><i></i><span>Aprobado por Ana</span><b>10:40</b></div>
+              <div class="step done"><i></i><span>Orden de pago #OP-1182</span><b>10:41</b></div>
+              <span class="viz-label">Ejemplo ilustrativo</span>
             </div>
           </article>
 
-          <!-- Stock -->
+          <!-- Agente en el panel -->
           <article class="card spot rv">
             <div class="card-copy">
-              <span class="tag">Operación</span>
-              <h3>Stock sincronizado</h3>
-              <p>Se vende en un canal y se descuenta en todos. Chau sobreventa, chau cancelaciones.</p>
+              <span class="tag">Un agente en cada panel</span>
+              <h3>Le pedís, te muestra y confirma</h3>
+              <p>Le pedís acciones en lenguaje natural y actúa según tu rol. Siempre te muestra lo que va a hacer y
+                espera tu confirmación.</p>
             </div>
-            <div class="viz viz-stock" aria-hidden="true">
-              <div class="stk"><span>Tienda Nube</span><b class="stk-n">12</b></div>
-              <div class="stk"><span>MercadoLibre</span><b class="stk-n">12</b></div>
-              <div class="stk"><span>Local</span><b class="stk-n">12</b></div>
-              <div class="stk-sale" id="stkSale">Venta en MercadoLibre</div>
-            </div>
-          </article>
-
-          <!-- Promos -->
-          <article class="card spot rv d1">
-            <div class="card-copy">
-              <span class="tag">Campañas</span>
-              <h3>Promos en un paso</h3>
-              <p>“20% en toda la línea invierno hasta el domingo.” Se aplica, se publica y se vuelve atrás solo.</p>
-            </div>
-            <div class="viz viz-promo" aria-hidden="true">
-              <div class="pr"><span>Buzo frisa</span><s>$34.000</s><b>$27.200</b></div>
-              <div class="pr"><span>Campera puffer</span><s>$89.000</s><b>$71.200</b></div>
-              <div class="pr"><span>Gorro lana</span><s>$12.500</s><b>$10.000</b></div>
-              <div class="pr-btn">Aplicado a 248 publicaciones</div>
-            </div>
-          </article>
-
-          <!-- Pedido -->
-          <article class="card spot rv d2">
-            <div class="card-copy">
-              <span class="tag">Postventa</span>
-              <h3>“¿Dónde está mi pedido?”, resuelto</h3>
-              <p>El comprador recibe cada novedad del envío sin que nadie tenga que buscarla.</p>
-            </div>
-            <div class="viz viz-track" aria-hidden="true">
-              <div class="trk">
-                <span class="t on">Pagado</span><span class="t on">Preparado</span><span class="t on cur">En
-                  camino</span><span class="t">Entregado</span>
+            <div class="viz viz-ask loop" aria-hidden="true">
+              <div class="va-me">Mandale al despachante los documentos de la #214</div>
+              <div class="va-bot">Voy a enviar <b>3 archivos</b> a despachante@… ¿Confirmás?
+                <span class="va-btn">Confirmar</span>
               </div>
-              <div class="trk-msg">Tu pedido #1043 salió hoy. Llega mañana entre 9 y 18 h.</div>
+              <div class="va-ok"><svg class="i"><use href="#i-check" /></svg> Enviado · quedó en el registro</div>
+              <span class="viz-label">Ejemplo ilustrativo</span>
             </div>
           </article>
 
-          <!-- Recompra -->
-          <article class="card spot span-2 rv">
+          <!-- WhatsApp -->
+          <article class="card spot span-2 wide-viz rv d1">
             <div class="card-copy">
-              <span class="tag">Fidelización</span>
-              <h3>Clientes que vuelven</h3>
-              <p>El que compró un sérum hace 60 días probablemente lo esté terminando. Un mensaje en el momento
-                justo, con su nombre y lo que compró, hace más que cualquier newsletter.</p>
+              <span class="tag">WhatsApp y mensajes</span>
+              <h3>Lo que llega por chat, entra solo al sistema</h3>
+              <p>Fotos, comprobantes y consultas que llegan por WhatsApp se cargan solos, en el lugar correcto y con
+                quién los mandó.</p>
             </div>
-            <div class="viz viz-wa" aria-hidden="true">
-              <div class="wa-bubble">
-                Hola Sofi. Hace dos meses te llevaste el Sérum Vitamina C. Si se te está terminando, esta semana
-                tenés envío gratis en la recompra.
-                <span class="wa-meta">10:15 ✓✓</span>
+            <div class="viz viz-chat loop" aria-hidden="true">
+              <div class="vc-wa">
+                <div class="vc-ticket"><b>YPF</b><i></i><i></i><i></i><strong>$ 38.500</strong></div>
+                <span>Nafta de la camioneta 🚚</span>
+                <small>Martín · 08:47 ✓✓</small>
               </div>
-              <div class="wa-bubble me">
-                ¡Justo! Me queda poquito. Pasame el link 🙌
-                <span class="wa-meta">10:22</span>
+              <div class="vc-arrow"></div>
+              <div class="vc-row">
+                <span class="vc-k">Gastos · Abril</span>
+                <div class="vc-line"><span>Combustible</span><b>$ 38.500</b><em>Martín</em><i></i></div>
               </div>
+              <span class="viz-label">Ejemplo ilustrativo</span>
             </div>
           </article>
 
-          <!-- Agente -->
-          <a href="#agente" class="card card-agent spot rv d1">
+          <!-- Tablero -->
+          <article class="card spot span-2 wide-viz rv">
             <div class="card-copy">
-              <span class="tag">Tu negocio, en una charla</span>
-              <h3>Un agente que sabe cómo viene tu semana</h3>
-              <p>¿Cuánto vendimos? ¿Cuántos carritos? ¿Qué se está por agotar? Le preguntás por WhatsApp y te
-                contesta con tus números.</p>
+              <span class="tag">Tablero de dirección</span>
+              <h3>Todo el negocio, en una sola vista</h3>
+              <p>Banco, cuentas corrientes, facturación y producción, al día. Sin pedirle números a nadie.</p>
             </div>
-            <span class="card-agent-go">Probalo acá abajo <span>↓</span></span>
+            <div class="viz viz-board loop" aria-hidden="true">
+              <div class="vb-kpis">
+                <div><small>Saldo en bancos</small><b>$ 48,2 M</b><em class="up">+3,1%</em></div>
+                <div><small>A cobrar</small><b>$ 12,7 M</b><em>18 clientes</em></div>
+                <div><small>Facturado del mes</small><b>$ 31,4 M</b><em class="up">+8%</em></div>
+                <div><small>Operaciones en curso</small><b>23</b><em class="warn">2 con demora</em></div>
+              </div>
+              <svg class="vb-spark" viewBox="0 0 400 70" preserveAspectRatio="none">
+                <path class="vb-area" d="M0 58 C40 55 60 46 90 48 S140 34 170 38 S220 22 250 28 S310 14 340 16 S385 8 400 9 L400 70 L0 70Z" />
+                <path class="vb-line" d="M0 58 C40 55 60 46 90 48 S140 34 170 38 S220 22 250 28 S310 14 340 16 S385 8 400 9" />
+              </svg>
+              <span class="viz-label">Ejemplo ilustrativo</span>
+            </div>
+          </article>
+
+          <!-- Integraciones -->
+          <a href="#contacto" class="card card-agent spot rv d1">
+            <div class="card-copy">
+              <span class="tag">Con lo que ya usás</span>
+              <h3>Sin cambiar de sistema</h3>
+              <p>Nos conectamos a tus mails, carpetas, planillas, WhatsApp, ARCA, bancos y tu ERP.</p>
+            </div>
+            <div class="int-chips"><span>Outlook</span><span>Gmail</span><span>OneDrive</span><span>Drive</span><span>Excel</span><span>WhatsApp</span><span>ARCA</span><span>ERP</span></div>
+            <span class="card-agent-go">Contanos qué usan <span>→</span></span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- ── AGENTE ── -->
-    <section id="agente" class="sec agent-sec dark">
+    <!-- ── CONFIANZA ── -->
+    <section id="confianza" class="sec agent-sec dark">
       <div class="agent-bg" aria-hidden="true"></div>
-      <div class="wrap agent-in">
-        <div class="agent-copy">
-          <span class="eyebrow rv">El agente de tu negocio</span>
-          <h2 class="rv">Preguntale a tu negocio como le preguntarías a <em>una persona.</em></h2>
-          <p class="sec-sub rv d1">Un agente conectado a tu tienda, MercadoLibre y Mercado Pago. Le escribís por
-            WhatsApp y te contesta con tus números reales. Sin abrir cinco pantallas, sin armar planillas.</p>
-          <ul class="agent-list rv d2">
-            <li>Ventas, carritos, preguntas y stock en una sola conversación</li>
-            <li>Te avisa cuando algo se sale de lo normal</li>
-            <li>Si le pedís una acción, te la muestra y espera tu confirmación</li>
-          </ul>
-          <p class="agent-hint rv d3">Tocá una pregunta para probarlo →</p>
+      <div class="wrap trust-in">
+        <div class="sec-head">
+          <span class="eyebrow rv">Confianza</span>
+          <h2 class="rv">Todo queda registrado. <em>Nada se hace sin permiso.</em></h2>
+          <p class="sec-sub rv d1">Cuando una empresa delega en agentes, la pregunta no es qué tan inteligentes son,
+            sino quién controla qué. Por eso cada acción tiene un responsable, un registro y, cuando hace falta, una
+            aprobación.</p>
         </div>
 
-        <div class="chat light rv d1" id="chat">
-          <div class="chat-top">
-            <div class="chat-avatar">c.</div>
-            <div class="chat-who">
-              <strong>Asistente de tu negocio</strong>
-              <span><i class="live-dot"></i> conectado a Tienda Nube, MercadoLibre y Mercado Pago</span>
+        <div class="trust">
+          <!-- Auditoría -->
+          <div class="audit light rv">
+            <div class="audit-top">
+              <strong>Registro de auditoría</strong>
+              <span class="audit-lock"><svg class="i"><use href="#i-lock" /></svg> No se puede editar ni borrar</span>
+            </div>
+            <div class="audit-tbl" role="table" aria-label="Ejemplo ilustrativo de registro de auditoría">
+              <div class="audit-row audit-hd" role="row">
+                <span role="columnheader">Hora</span><span role="columnheader">Quién</span><span
+                  role="columnheader">Qué hizo</span><span role="columnheader">Aprobó</span>
+              </div>
+              <div id="auditBody" role="rowgroup">
+                <div class="audit-row" role="row"><span role="cell">14:32</span><span role="cell"><i class="who ag">ag</i>Agente de pagos</span><span role="cell">Generó la orden de pago #OP-1182</span><span role="cell" class="ok">Ana R. ✓</span></div>
+                <div class="audit-row" role="row"><span role="cell">14:31</span><span role="cell"><i class="who ag">ag</i>Agente de documentos</span><span role="cell">Archivó el B/L en la operación #214</span><span role="cell" class="dim">automático</span></div>
+                <div class="audit-row" role="row"><span role="cell">14:29</span><span role="cell"><i class="who">LM</i>Lucía M.</span><span role="cell">Corrigió el proveedor de la factura A-0098</span><span role="cell" class="dim">—</span></div>
+              </div>
+            </div>
+            <div class="audit-foot">Ejemplo ilustrativo · empresa ficticia</div>
+          </div>
+
+          <div class="trust-row">
+            <!-- Roles -->
+            <div class="roles light rv">
+              <strong class="t-h"><svg class="i"><use href="#i-user" /></svg> Permisos por rol</strong>
+              <p class="t-p">Cada persona, y cada agente, puede hacer solo lo que le corresponde.</p>
+              <table class="roles-tbl">
+                <thead>
+                  <tr><th scope="col"><span class="sr-only">Rol</span></th><th scope="col">Ver</th><th scope="col">Proponer</th><th scope="col">Aprobar</th><th scope="col">Pagar</th></tr>
+                </thead>
+                <tbody>
+                  <tr tabindex="0"><th scope="row">Dirección</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="n">–</td></tr>
+                  <tr tabindex="0"><th scope="row">Administración</th><td class="y">✓</td><td class="y">✓</td><td class="y sm">hasta $ 2 M</td><td class="y">✓</td></tr>
+                  <tr tabindex="0"><th scope="row">Operaciones</th><td class="y">✓</td><td class="y">✓</td><td class="n">–</td><td class="n">–</td></tr>
+                  <tr tabindex="0" class="is-agent"><th scope="row">Agente</th><td class="y">✓</td><td class="y">✓</td><td class="n">–</td><td class="n">–</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Humano en el medio -->
+            <div class="hitl light rv d1" id="hitl">
+              <strong class="t-h"><svg class="i"><use href="#i-shield" /></svg> Una persona en el medio</strong>
+              <p class="t-p">El agente propone. Vos decidís. Probalo:</p>
+              <div class="hitl-card" aria-live="polite">
+                <span class="hitl-k">Acción propuesta por el agente</span>
+                <p class="hitl-what" id="hitlWhat">Pagar <b>$ 1.240.000</b> a Transportes Andinos (factura A-0098)</p>
+                <div class="hitl-btns" id="hitlBtns">
+                  <button type="button" class="hb-no" data-d="no">Rechazar</button>
+                  <button type="button" class="hb-yes" data-d="yes">Aprobar</button>
+                </div>
+                <p class="hitl-res" id="hitlRes" hidden></p>
+              </div>
+              <span class="t-mini">Ejemplo ilustrativo</span>
+            </div>
+
+            <!-- Datos -->
+            <div class="data-card rv d2">
+              <strong class="t-h"><svg class="i"><use href="#i-db" /></svg> Tus datos, cuidados</strong>
+              <!-- TODO Carlos: confirmar el alcance exacto de esta promesa (dónde se alojan los datos por defecto, backups) -->
+              <p>Cuando hace falta, todo corre en tu propia infraestructura. Nada se pierde: cada documento, cada
+                cambio y cada aprobación quedan guardados y se pueden consultar.</p>
+              <ul>
+                <li>Accesos por usuario y por rol</li>
+                <li>Historial completo de cada acción</li>
+                <li>Tu información no se usa para nada más</li>
+              </ul>
             </div>
           </div>
-          <div class="chat-body" id="chatBody" aria-live="polite">
-            <div class="msg bot">Hola 👋 Tengo a mano ventas, carritos, preguntas y stock. ¿Qué querés saber?</div>
+
+          <div class="gradual rv">
+            <span class="gradual-ico"><svg class="i"><use href="#i-steps" /></svg></span>
+            <p><strong>Autonomía gradual.</strong> Nada pasa a ser automático de un día para el otro. Primero el sistema
+              propone y tu equipo revisa. Cuando los resultados lo justifican, y vos lo decidís, el agente gana
+              autonomía.</p>
           </div>
-          <div class="chat-chips" id="chatChips">
-            <button data-q="ventas">¿Cuántas ventas tuvimos esta semana?</button>
-            <button data-q="carritos">¿Cuántos carritos se abandonaron?</button>
-            <button data-q="stock">¿Qué se está por quedar sin stock?</button>
-            <button data-q="preguntas">¿Cuántas preguntas entraron hoy en ML?</button>
-          </div>
-          <div class="chat-foot">Demo con datos de ejemplo. Tu agente responde con los números de tu negocio.</div>
         </div>
       </div>
     </section>
 
-    <!-- ── CÓMO TRABAJAMOS ── -->
-    <section id="como" class="sec">
-      <div class="wrap">
-        <div class="sec-head center">
-          <span class="eyebrow rv">Cómo trabajo</span>
-          <h2 class="rv">Simple, cercano y sin vueltas.</h2>
+    <!-- ── MÉTODO ── -->
+    <section id="metodo" class="sec">
+      <div class="wrap method">
+        <div class="sec-head method-head">
+          <span class="eyebrow rv">Cómo trabajamos</span>
+          <h2 class="rv">Un método, paso a paso y sin sorpresas.</h2>
+          <p class="sec-sub rv d1">Nos hacemos responsables de que la operación funcione: desde entender el negocio
+            hasta acompañar a tu equipo cuando ya está andando.</p>
+          <a href="https://cal.com/char.developer/15min" class="btn btn-primary rv d2" target="_blank"
+            rel="noopener">Empezar por el diagnóstico <span class="arr">→</span></a>
         </div>
-        <ol class="steps" id="steps">
+        <ol class="steps v-steps" id="steps">
           <li class="stp rv">
             <span class="stp-n">01</span>
-            <h3>Charlamos 15 minutos</h3>
-            <p>Me contás cómo vendés hoy y qué te está comiendo tiempo. Sin compromiso y sin tecnicismos.</p>
+            <div><h3>Diagnóstico</h3>
+              <p>Entendemos cómo funciona tu negocio y elegimos juntos un proceso piloto: el que más tiempo le saca a
+                tu equipo.</p></div>
           </li>
-          <li class="stp rv d1">
+          <li class="stp rv">
             <span class="stp-n">02</span>
-            <h3>Te digo qué conviene</h3>
-            <p>Si una app que ya existe lo resuelve, te la recomiendo. Si vale la pena construir algo, te paso
-              alcance, precio y plazo por escrito.</p>
+            <div><h3>Cálculo de valor</h3>
+              <p>Medimos cuánto te cuesta hoy ese proceso en horas, errores y demoras, para que la decisión se tome con
+                números.</p></div>
           </li>
-          <li class="stp rv d2">
+          <li class="stp rv">
             <span class="stp-n">03</span>
-            <h3>Lo construyo a la vista</h3>
-            <p>Ves los avances. Lo probás con tus productos y tus clientes antes de activarlo.</p>
+            <div><h3>Propuesta por etapas</h3>
+              <p>Te pasamos una propuesta por escrito, dividida en etapas y con precio fijo. Sabés qué recibís en cada
+                una.</p></div>
           </li>
-          <li class="stp rv d3">
+          <li class="stp rv">
             <span class="stp-n">04</span>
-            <h3>Te sigo acompañando</h3>
-            <p>Lo dejo funcionando, te muestro cómo usarlo y sigo cerca después. Si surge una duda, me escribís a mí.</p>
+            <div><h3>Construcción a la vista</h3>
+              <p>Ves resultados en semanas, no en meses. Lo probás con tus datos reales antes de activarlo.</p></div>
+          </li>
+          <li class="stp rv">
+            <span class="stp-n">05</span>
+            <div><h3>Capacitación</h3>
+              <p>Le enseñamos a tu equipo a usarlo y a entender qué hace cada agente. Nadie queda afuera.</p></div>
+          </li>
+          <li class="stp rv">
+            <span class="stp-n">06</span>
+            <div><h3>Autonomía gradual y acompañamiento</h3>
+              <p>Empezamos con revisión humana en todo. A medida que los resultados lo justifican, sube el nivel. Y
+                seguimos cerca.</p></div>
+          </li>
+          <li class="stp rv">
+            <span class="stp-n">07</span>
+            <div><h3>Siguiente proceso</h3>
+              <p>Con el primero andando, elegimos el próximo. La empresa sube de nivel proceso por proceso.</p>
+              <span class="stp-loop"><svg class="i"><use href="#i-loop" /></svg> y volvemos al paso 01</span></div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- ── EN PÚBLICO ── -->
-    <section id="en-publico" class="sec sec-alt">
+    <!-- ── CASO REAL ── -->
+    <section id="caso" class="sec sec-alt">
       <div class="wrap">
-        <div class="sec-head split-head">
-          <div>
-            <span class="eyebrow rv">Construyo en público</span>
-            <h2 class="rv">Muestro el trabajo mientras lo hago.</h2>
-          </div>
-          <p class="sec-sub rv d1">El problema, cómo lo pensé y cómo quedó. Prefiero enseñarte algo
-            funcionando antes que explicarte lo que se podría hacer.</p>
+        <div class="sec-head">
+          <span class="eyebrow rv">Caso real</span>
+          <h2 class="rv">Una empresa de comercio exterior, del mail al tablero.</h2>
+          <p class="sec-sub rv d1">Sin nombres, porque la confidencialidad también es parte del trabajo.</p>
         </div>
-
-        <div class="work-grid">
-          <article class="work spot rv" data-project="promora" tabindex="0" role="button"
-            aria-label="Ver proyecto Promora">
-            <div class="work-img"><img src="images/promora/promo1.png" alt="" loading="lazy"></div>
-            <div class="work-body">
-              <span class="work-k">Promociones en masa · Mercado Libre</span>
-              <h3>Promora</h3>
-              <p>Empezó como una herramienta para un cliente con más de 2.000 publicaciones y hoy es un producto.
-                Suma cientos de publicaciones a las promos de una vez y antes de aplicar te muestra qué productos
-                pierden plata con el descuento.</p>
-              <span class="work-more">Ver cómo quedó →</span>
-            </div>
+        <!-- TODO Carlos: revisar que cada antes/después sea fiel al caso y no identifique a la empresa -->
+        <div class="case">
+          <article class="case-c rv">
+            <span class="tag">Control documental</span>
+            <div class="ba"><span class="ba-k">Antes</span><p>Los documentos de cada operación llegaban por mail y se
+                ordenaban a mano.</p></div>
+            <span class="ba-arrow" aria-hidden="true"></span>
+            <div class="ba after"><span class="ba-k">Después</span><p>Un agente lee los mails, archiva cada documento
+                en su operación y el tablero muestra qué falta.</p></div>
           </article>
-          <article class="work spot rv d1" data-project="hardex" tabindex="0" role="button"
-            aria-label="Ver proyecto Hardex">
-            <div class="work-img"><img src="images/hardex/hardex1.png" alt="" loading="lazy"></div>
-            <div class="work-body">
-              <span class="work-k">Marketplace · Hardware certificado</span>
-              <h3>Hardex</h3>
-              <p>Vender hardware usado era un ida y vuelta de fotos, regateos y desconfianza. Ahora cotizás en
-                dos minutos, el equipo se testea y llega al comprador ideal.</p>
-              <span class="work-more">Ver cómo quedó →</span>
-            </div>
+          <article class="case-c rv d1">
+            <span class="tag">Gastos y pagos</span>
+            <div class="ba"><span class="ba-k">Antes</span><p>Los gastos se aprobaban por WhatsApp y se cargaban
+                después.</p></div>
+            <span class="ba-arrow" aria-hidden="true"></span>
+            <div class="ba after"><span class="ba-k">Después</span><p>Un circuito único: carga, validación, aprobación
+                por rol y orden de pago, todo registrado.</p></div>
           </article>
-          <article class="work spot rv d2" data-project="presupuestosya" tabindex="0" role="button"
-            aria-label="Ver proyecto Presupuestos Ya">
-            <div class="work-img"><img src="images/prespuestosya/pya1.png" alt="" loading="lazy"></div>
-            <div class="work-body">
-              <span class="work-k">Producto propio · Suscripciones</span>
-              <h3>Presupuestos Ya</h3>
-              <p>Profesionales que perdían trabajos por tardar días en presupuestar. Ahora lo arman en un minuto,
-                con cobro de suscripción incluido.</p>
-              <span class="work-more">Ver cómo quedó →</span>
-            </div>
+          <article class="case-c rv d2">
+            <span class="tag">Agente en los paneles</span>
+            <div class="ba"><span class="ba-k">Antes</span><p>Para hacer algo había que saber dónde estaba cada
+                cosa.</p></div>
+            <span class="ba-arrow" aria-hidden="true"></span>
+            <div class="ba after"><span class="ba-k">Después</span><p>El equipo le pide acciones al agente dentro del
+                panel, y el agente confirma antes de ejecutar.</p></div>
+          </article>
+          <article class="case-c rv d3">
+            <span class="tag">Tablero de dirección</span>
+            <div class="ba"><span class="ba-k">Antes</span><p>El estado del negocio se armaba a fin de mes.</p></div>
+            <span class="ba-arrow" aria-hidden="true"></span>
+            <div class="ba after"><span class="ba-k">Después</span><p>La dirección ve banco, cuentas corrientes y
+                operaciones al día.</p></div>
           </article>
         </div>
-
-        <div class="social rv">
-          <div>
-            <strong>Lo próximo que construya lo vas a ver primero en redes.</strong>
-            <span>Casos de tiendas, demos y lo que se puede hacer hoy para vender online.</span>
-          </div>
-          <div class="social-links">
-            <a href="https://www.instagram.com/char.developer" target="_blank" rel="noopener">Instagram</a>
-            <a href="https://www.tiktok.com/@char.developer" target="_blank" rel="noopener">TikTok</a>
-            <a href="https://www.youtube.com/@char.developer" target="_blank" rel="noopener">YouTube</a>
-            <a href="https://www.linkedin.com/in/arandacarlosdamian/" target="_blank" rel="noopener">LinkedIn</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── ENCAJA ── -->
-    <section class="sec">
-      <div class="wrap">
-        <div class="sec-head center">
-          <span class="eyebrow rv">Hablemos claro</span>
-          <h2 class="rv">No es para todos. Y está bien.</h2>
-          <p class="sec-sub rv d1">Prefiero decirte que no te conviene antes que venderte algo que no necesitás.
-          </p>
-        </div>
-        <div class="fit">
-          <div class="fit-col yes rv">
-            <h3><span>✓</span> Te va a servir si…</h3>
-            <ul>
-              <li>Ya vendés y tenés un volumen que te ocupa el día</li>
-              <li>Respondés preguntas y mensajes todo el tiempo, incluso de noche</li>
-              <li>Vendés en más de un canal y el stock se te desacomoda</li>
-              <li>Sentís que se escapan ventas por no llegar a todo</li>
-            </ul>
-          </div>
-          <div class="fit-col no rv d1">
-            <h3><span>–</span> Quizás todavía no, si…</h3>
-            <ul>
-              <li>Estás arrancando y vendés pocas unidades por semana: una app de tu tienda probablemente alcance</li>
-              <li>Ya existe una herramienta que resuelve lo tuyo: te la voy a recomendar</li>
-              <li>Buscás reemplazar del todo a tu equipo: un asistente saca trabajo repetitivo, no reemplaza el
-                criterio de una persona</li>
-            </ul>
-          </div>
+        <!-- Si al lanzar no hay métricas reales, esta fila se oculta entera -->
+        <div class="case-metrics rv" id="caseMetrics">
+          <div><b class="todo">[TODO Carlos: horas por semana ahorradas en control documental]</b><span>horas por semana
+              ahorradas en control documental</span></div>
+          <div><b class="todo">[TODO Carlos: tiempo de aprobación de un pago, antes vs. después]</b><span>para aprobar un
+              pago</span></div>
+          <div><b class="todo">[TODO Carlos: semanas hasta los primeros resultados]</b><span>hasta los primeros
+              resultados</span></div>
         </div>
       </div>
     </section>
 
     <!-- ── QUIÉN ── -->
-    <section id="quien" class="sec sec-alt">
+    <section id="quien" class="sec">
       <div class="wrap about">
         <div class="about-photo rv">
           <div class="about-frame">
-            <img src="images/carlos.jpg" alt="Carlos Aranda, fundador de char.developer" loading="lazy">
+            <img src="/images/carlos.jpg" alt="Carlos Aranda, fundador de char.developer" loading="lazy">
           </div>
           <div class="about-badge">
             <strong>6+ años</strong>
@@ -582,13 +817,12 @@
         <div class="about-copy">
           <span class="eyebrow rv">Quién está detrás</span>
           <h2 class="rv">Carlos Aranda</h2>
-          <p class="about-lead rv d1">Ingeniero en sistemas. Más de 6 años construyendo integraciones para Oracle,
-            retailers internacionales y consultoras.</p>
-          <p class="rv d1">Vengo de sistemas donde un error significa miles de pedidos mal procesados. Ahí aprendí a
-            conectar sistemas que no fueron hechos para hablarse entre sí.</p>
-          <p class="rv d2">Eso es exactamente lo que necesita un negocio que tiene el stock en un lado, las ventas en
-            otro y los clientes preguntando en un tercero. Hoy aplico esa misma ingeniería a tiendas que venden
-            online. Y trabajás directo conmigo, de principio a fin.</p>
+          <p class="about-lead rv d1">Fundador de char.developer. Ingeniero en sistemas, con más de 6 años construyendo
+            integraciones para Oracle, retailers internacionales y consultoras.</p>
+          <p class="rv d1">Viene de sistemas donde un error significa miles de pedidos mal procesados. Ahí aprendió que
+            la tecnología funciona cuando hay control, registro y alguien responsable de cada paso.</p>
+          <p class="rv d2">Ese es el método que lidera hoy en char.developer: acompañar a cada empresa en su paso a los
+            agentes de IA, de forma ordenada y gradual, y quedarse cerca para que funcione.</p>
           <div class="chips rv d3">
             <span>Oracle Integration Certified</span>
             <span>PL/SQL Certified</span>
@@ -626,46 +860,190 @@
       </div>
     </section>
 
+    <!-- ── ENCAJA ── -->
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head center">
+          <span class="eyebrow rv">Hablemos claro</span>
+          <h2 class="rv">No es para todas las empresas. Y está bien.</h2>
+          <p class="sec-sub rv d1">Preferimos decirte que todavía no te conviene antes que venderte algo que no
+            necesitás.</p>
+        </div>
+        <div class="fit">
+          <div class="fit-col yes rv">
+            <h3><span>✓</span> Te va a servir si…</h3>
+            <ul>
+              <li>Tu equipo repite las mismas tareas todos los días</li>
+              <li>Gran parte de la operación pasa por mails y planillas de Excel</li>
+              <li>Hay información clave que depende de una sola persona</li>
+              <li>Querés avanzar rápido, pero con orden y control</li>
+            </ul>
+          </div>
+          <div class="fit-col no rv d1">
+            <h3><span>–</span> Quizás todavía no, si…</h3>
+            <ul>
+              <li>Buscás reemplazar a todo tu equipo: los agentes sacan lo repetitivo, el criterio sigue siendo de las
+                personas</li>
+              <li>Una herramienta estándar ya te resuelve el problema: te la vamos a recomendar</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ¿VENDÉS ONLINE? ── -->
+    <section class="sec sec-tight">
+      <div class="wrap">
+        <div class="ecom rv">
+          <div class="ecom-copy">
+            <span class="eyebrow">¿Vendés online?</span>
+            <h2>También ayudamos a tiendas online.</h2>
+            <p>Atención automática a compradores, stock sincronizado entre canales, carritos recuperados y promociones
+              masivas en Mercado Libre con <strong>Promora</strong>.</p>
+            <div class="chips"><span>Tienda Nube</span><span>Shopify</span><span>WooCommerce</span><span>Mercado
+                Libre</span></div>
+            <a href="/ecommerce" class="btn btn-ghost">Ver soluciones para ecommerce <span class="arr">→</span></a>
+          </div>
+          <ul class="feed ecom-feed" aria-hidden="true">
+            <li><span class="ico" style="background:rgba(201,146,0,.12);color:rgb(201,146,0)">✓</span><span
+                class="t"><strong>Pregunta respondida</strong><small>MercadoLibre · “¿Hacen factura A?”</small></span><span
+                class="v">9 s</span></li>
+            <li><span class="ico" style="background:rgba(123,77,255,.12);color:rgb(123,77,255)">⇄</span><span
+                class="t"><strong>Stock sincronizado</strong><small>Buzo frisa gris · 3 canales</small></span><span
+                class="v">12 → 11</span></li>
+            <li><span class="ico" style="background:rgba(63,85,221,.12);color:rgb(63,85,221)">%</span><span
+                class="t"><strong>Promo aplicada con Promora</strong><small>Línea invierno · 248
+                  publicaciones</small></span><span class="v">−20%</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EN PÚBLICO ── -->
+    <section id="en-publico" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head split-head">
+          <div>
+            <span class="eyebrow rv">Construimos en público</span>
+            <h2 class="rv">Mostramos el trabajo mientras lo hacemos.</h2>
+          </div>
+          <p class="sec-sub rv d1">El problema, cómo lo pensamos y cómo quedó. Preferimos mostrarte algo
+            funcionando antes que explicarte lo que se podría hacer.</p>
+        </div>
+
+        <div class="videos">
+          <div class="yt rv" data-yt="" data-title="Video 1">
+            <span class="yt-play"><svg class="i"><use href="#i-play" /></svg></span>
+            <span class="yt-t">Cómo trabaja un agente con aprobación humana</span>
+            <span class="todo">[TODO Carlos: link del video de YouTube]</span>
+          </div>
+          <div class="yt rv d1" data-yt="" data-title="Video 2">
+            <span class="yt-play"><svg class="i"><use href="#i-play" /></svg></span>
+            <span class="yt-t">Del mail a la carpeta de operación, sin tocar nada</span>
+            <span class="todo">[TODO Carlos: link del video de YouTube]</span>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <article class="work spot rv" data-project="promora" tabindex="0" role="button"
+            aria-label="Ver proyecto Promora">
+            <div class="work-img"><img src="/images/promora/promo1.png" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <span class="work-k">Promociones en masa · Mercado Libre</span>
+              <h3>Promora</h3>
+              <p>Empezó como una herramienta para un cliente con más de 2.000 publicaciones y hoy es un producto.
+                Suma cientos de publicaciones a las promos de una vez y antes de aplicar te muestra qué productos
+                pierden plata con el descuento.</p>
+              <span class="work-more">Ver cómo quedó →</span>
+            </div>
+          </article>
+          <article class="work spot rv d1" data-project="hardex" tabindex="0" role="button"
+            aria-label="Ver proyecto Hardex">
+            <div class="work-img"><img src="/images/hardex/hardex1.png" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <span class="work-k">Marketplace · Hardware certificado</span>
+              <h3>Hardex</h3>
+              <p>Vender hardware usado era un ida y vuelta de fotos, regateos y desconfianza. Ahora cotizás en
+                dos minutos, el equipo se testea y llega al comprador ideal.</p>
+              <span class="work-more">Ver cómo quedó →</span>
+            </div>
+          </article>
+          <article class="work spot rv d2" data-project="presupuestosya" tabindex="0" role="button"
+            aria-label="Ver proyecto Presupuestos Ya">
+            <div class="work-img"><img src="/images/prespuestosya/pya1.png" alt="" loading="lazy"></div>
+            <div class="work-body">
+              <span class="work-k">Producto propio · Suscripciones</span>
+              <h3>Presupuestos Ya</h3>
+              <p>Profesionales que perdían trabajos por tardar días en presupuestar. Ahora lo arman en un minuto,
+                con cobro de suscripción incluido.</p>
+              <span class="work-more">Ver cómo quedó →</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="social rv">
+          <div>
+            <strong>Lo próximo que construyamos lo vas a ver primero en redes.</strong>
+            <span>Casos de empresas, demos y lo que se puede hacer hoy con agentes de IA.</span>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/char.developer" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.tiktok.com/@char.developer" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://www.youtube.com/@char.developer" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://www.linkedin.com/in/arandacarlosdamian/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ── FAQ ── -->
     <section id="preguntas" class="sec">
       <div class="wrap faq-wrap">
         <div class="sec-head">
           <span class="eyebrow rv">Preguntas frecuentes</span>
-          <h2 class="rv">Lo que me suelen preguntar.</h2>
-          <p class="sec-sub rv d1">¿Tenés otra duda? Escribime por WhatsApp y te respondo yo, no un
-            asistente.</p>
+          <h2 class="rv">Lo que nos suelen preguntar.</h2>
+          <p class="sec-sub rv d1">¿Tenés otra duda? Escribinos por WhatsApp y te responde una persona, no un
+            agente.</p>
         </div>
         <div class="faq rv d1">
           <details>
-            <summary>¿Tengo que cambiar de plataforma?</summary>
-            <p>No. Trabajo con lo que ya usás: Tienda Nube, Shopify, WooCommerce, MercadoLibre, Mercado Pago,
-              WhatsApp. Lo que construyo se conecta a eso.</p>
+            <summary>¿Los agentes reemplazan a mi equipo?</summary>
+            <p>No. Se encargan de lo repetitivo, como leer mails, cargar datos o armar carpetas, para que tu equipo
+              dedique su tiempo a lo que necesita criterio: clientes, proveedores y decisiones. Las decisiones
+              importantes siempre pasan por una persona.</p>
           </details>
           <details>
-            <summary>¿Necesito saber de tecnología?</summary>
-            <p>Para nada. Vos me contás cómo funciona tu negocio y yo me ocupo de la parte técnica. Te
-              explico todo en criollo.</p>
+            <summary>¿Qué pasa con mis datos?</summary>
+            <!-- TODO Carlos: validar el alcance exacto que querés prometer -->
+            <p>Quedan registrados y bajo tu control. Cada acción guarda quién la hizo y quién la aprobó. Cuando la
+              empresa lo necesita, todo corre en su propia infraestructura.</p>
           </details>
           <details>
-            <summary>¿El asistente puede responder cualquier cosa?</summary>
-            <p>Responde bien lo que sabe de tu negocio: productos, stock, envíos, medios de pago, políticas. Cuando
-              algo se sale de eso, no inventa: lo deriva a una persona de tu equipo. Lo configuramos juntos y lo
-              probás antes de activarlo.</p>
+            <summary>Ya usamos ChatGPT, ¿en qué cambia?</summary>
+            <p>ChatGPT ayuda a una persona con una tarea puntual. Lo que hacemos nosotros es integrar la IA a los
+              procesos de la empresa: conectada a tus mails, documentos y sistemas, con permisos por rol y un registro
+              de todo lo que hace.</p>
           </details>
           <details>
             <summary>¿Cuánto cuesta?</summary>
-            <p>Depende de qué haya que resolver y qué sistemas conectar. Después de la primera charla te paso un
-              presupuesto cerrado por escrito, sin sorpresas. Si no te cierra, no pasa nada.</p>
+            <!-- TODO Carlos: ¿el diagnóstico es gratis o pago? -->
+            <p>Trabajamos por etapas. Después del diagnóstico te pasamos una propuesta por escrito con precio fijo
+              para cada etapa, así sabés de antemano cuánto vas a invertir y qué vas a recibir.</p>
           </details>
           <details>
             <summary>¿Cuánto tarda?</summary>
-            <p>Una solución puntual suele estar andando en pocas semanas. Te doy el plazo antes de arrancar, y
-              vas viendo los avances en el camino.</p>
+            <p>Los primeros resultados se ven en semanas. Empezamos por un proceso piloto y, cuando está andando,
+              seguimos con el próximo.</p>
           </details>
           <details>
-            <summary>¿Y si algo deja de funcionar?</summary>
-            <p>Dejo todo monitoreado para enterarme antes que vos. Y sigo cerca después del lanzamiento:
-              no te dejo solo con algo que no entendés.</p>
+            <summary>¿Qué pasa si algo falla?</summary>
+            <p>Todo queda monitoreado y registrado, así que se puede ver qué pasó y corregirlo. Mientras el agente
+              gana autonomía, una persona revisa sus acciones. Y seguimos acompañando después del lanzamiento.</p>
+          </details>
+          <details>
+            <summary>¿Tengo que cambiar mis sistemas?</summary>
+            <p>No. Trabajamos con lo que ya usás (Outlook, Gmail, Drive, Excel, WhatsApp, tu ERP) y lo conectamos. Si
+              en algún caso conviene sumar algo, te lo explicamos antes.</p>
           </details>
         </div>
       </div>
@@ -678,56 +1056,63 @@
         <div class="cta-box dark">
           <div class="cta-copy">
             <span class="eyebrow">Hablemos</span>
-            <h2>Si vendés online y algo de esto te sirve, <em>hablemos.</em></h2>
-            <p>Contame qué te está comiendo tiempo o costando ventas. Te respondo yo, con una opinión honesta,
-              aunque la respuesta sea “esto no lo necesitás”.</p>
+            <h2>Si tu equipo pierde tiempo en tareas repetitivas, <em>hablemos.</em></h2>
+            <p>Contanos qué proceso te gustaría ordenar primero. Te respondemos con una opinión honesta, aunque la
+              respuesta sea “esto todavía no lo necesitás”.</p>
             <div class="cta-direct">
-              <a href="https://wa.me/5491173644722?text=Hola%20Carlos%2C%20vendo%20online%20y%20quer%C3%ADa%20consultarte%20por..."
+              <a href="https://wa.me/5491173644722?text=Hola%2C%20quiero%20digitalizar%20un%20proceso%20de%20mi%20empresa..."
                 class="btn btn-wa" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
                   <path
                     d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35M12.05 21.79a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 012.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0012.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 005.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 00-3.48-8.41z" />
                 </svg>
-                Escribime por WhatsApp
+                Escribinos por WhatsApp
               </a>
               <a href="https://cal.com/char.developer/15min" class="btn btn-ghost" target="_blank"
-                rel="noopener">Agendá 15 minutos →</a>
+                rel="noopener">Agendá un diagnóstico →</a>
             </div>
           </div>
 
-          <form class="form light" id="contactForm" novalidate>
+          <form class="form light" id="contactForm" novalidate
+            data-err="Completá tu nombre, tu empresa, cómo contactarte y qué proceso te lleva más tiempo.">
             <input type="hidden" name="access_key" value="6b1c3d16-a56e-4ca8-bf99-e561f0416803">
-            <input type="hidden" name="subject" value="Nuevo contacto desde la web — char.developer">
+            <input type="hidden" name="subject" value="Nuevo diagnóstico desde la web — char.developer">
             <input type="hidden" name="from_name" value="char.developer web">
             <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
 
             <div class="f-row">
               <label class="f">
                 <span>Tu nombre</span>
-                <input type="text" name="name" required placeholder="Sofía" autocomplete="name">
+                <input type="text" name="name" required placeholder="Ana" autocomplete="name">
               </label>
               <label class="f">
-                <span>Email o WhatsApp</span>
-                <input type="text" name="email" required placeholder="sofi@mitienda.com" autocomplete="email">
+                <span>Empresa y rubro</span>
+                <input type="text" name="empresa" required placeholder="Importadora · comex"
+                  autocomplete="organization">
               </label>
             </div>
 
-            <fieldset class="f">
-              <legend>¿Dónde vendés?</legend>
-              <div class="opts">
-                <label><input type="checkbox" name="plataformas" value="Tienda Nube"><span>Tienda Nube</span></label>
-                <label><input type="checkbox" name="plataformas" value="Shopify"><span>Shopify</span></label>
-                <label><input type="checkbox" name="plataformas" value="WooCommerce"><span>WooCommerce</span></label>
-                <label><input type="checkbox" name="plataformas" value="MercadoLibre"><span>MercadoLibre</span></label>
-                <label><input type="checkbox" name="plataformas" value="Otro"><span>Otro</span></label>
-              </div>
-            </fieldset>
+            <label class="f">
+              <span>Email o WhatsApp</span>
+              <input type="text" name="email" required placeholder="ana@empresa.com" autocomplete="email">
+            </label>
 
             <label class="f">
-              <span>¿Qué te está comiendo tiempo?</span>
+              <span>¿Qué proceso te está comiendo más tiempo?</span>
               <textarea name="message" rows="3" required
-                placeholder="Ej: respondo preguntas de MercadoLibre hasta las 12 de la noche…"></textarea>
+                placeholder="Ej: ordenar los documentos de cada operación que llegan por mail…"></textarea>
             </label>
+
+            <fieldset class="f">
+              <legend>¿Qué usan hoy?</legend>
+              <div class="opts">
+                <label><input type="checkbox" name="herramientas" value="Excel"><span>Excel</span></label>
+                <label><input type="checkbox" name="herramientas" value="Mails"><span>Mails</span></label>
+                <label><input type="checkbox" name="herramientas" value="ERP"><span>ERP</span></label>
+                <label><input type="checkbox" name="herramientas" value="WhatsApp"><span>WhatsApp</span></label>
+                <label><input type="checkbox" name="herramientas" value="Otro"><span>Otro</span></label>
+              </div>
+            </fieldset>
 
             <button type="submit" class="btn btn-primary btn-lg btn-block">Enviar <span class="arr">→</span></button>
             <p class="form-status" id="formStatus" role="status"></p>
@@ -742,7 +1127,8 @@
     <div class="wrap foot-in">
       <div>
         <a href="#top" class="logo"><span>char<span class="logo-dot">.</span>developer</span></a>
-        <p>Soluciones para negocios que venden online. Buenos Aires, Argentina.</p>
+        <p>Agentes de IA y digitalización de procesos para empresas. <a href="/ecommerce" class="foot-inline">¿Vendés
+            online? →</a></p>
       </div>
       <nav class="foot-links" aria-label="Redes">
         <a href="https://www.instagram.com/char.developer" target="_blank" rel="noopener">Instagram</a>
@@ -756,7 +1142,7 @@
 
   <!-- WhatsApp flotante -->
   <a href="https://wa.me/5491173644722" class="wa-float" target="_blank" rel="noopener"
-    aria-label="Escribime por WhatsApp">
+    aria-label="Escribinos por WhatsApp">
     <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
       <path
         d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35M12.05 21.79a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 012.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0012.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 005.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 00-3.48-8.41z" />
@@ -786,7 +1172,8 @@
     </div>
   </div>
 
-  <script src="js/main.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/agents.js" defer></script>
 </body>
 
 </html>
