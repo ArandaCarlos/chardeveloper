@@ -4272,6 +4272,7 @@ h2 em {
 
 .yt.ready {
   cursor: pointer;
+  background: linear-gradient(to top, rgba(20, 26, 61, .85), rgba(20, 26, 61, .15) 60%), var(--thumb) center / cover, var(--navy);
 }
 
 .yt-play {

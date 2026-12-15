@@ -276,6 +276,7 @@
     const id = (box.dataset.yt || '').trim();
     if (!id) return; // sin link todavía: queda el placeholder
     box.classList.add('ready');
+    box.style.setProperty('--thumb', `url(https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg)`);
     box.setAttribute('role', 'button');
     box.tabIndex = 0;
     box.setAttribute('aria-label', 'Reproducir video: ' + (box.dataset.title || ''));

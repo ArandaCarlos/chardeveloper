@@ -149,7 +149,7 @@ Recomiendo la A porque es la frase central y se entiende sin saber qué es un ag
 > Acompañamos a empresas que todavía trabajan con mails, Excel y papeles a digitalizar sus procesos y a poner agentes de IA a trabajar, con trazabilidad y control humano en cada paso.
 
 **CTAs:**
-- Primario (naranja, magnético): `Agendá un diagnóstico →` → Cal.com (`https://cal.com/char.developer/15min`). [TODO Carlos: ¿querés un evento de Cal.com específico para "diagnóstico", por ejemplo de 30 min?]
+- Primario (naranja, magnético): `Agendá un diagnóstico →` → Cal.com (`https://cal.com/char.developer/15min`).
 - Secundario (ghost): `¿En qué nivel está tu empresa?` → `#niveles`
 
 **Línea de confianza** (reutiliza `.hero-trust`, con la foto de Carlos):
@@ -547,9 +547,9 @@ Ajuste de implementación: la itálica serif quedó en 3 títulos (hero, Confian
 
 | # | Dónde | Qué falta |
 |---|---|---|
-| 1 | Hero / Contacto | ¿Evento de Cal.com específico para "diagnóstico"? (hoy: `/15min`) |
-| 2 | Integraciones | Qué ERPs y bancos nombrar (solo los que podemos integrar de verdad) |
-| 3 | Niveles | Link al video de YouTube de niveles |
+| 1 | Hero / Contacto | ✓ Resuelto: se usa el `/15min` actual |
+| 2 | Integraciones | ✓ Resuelto: SAP, Oracle NetSuite, Microsoft Dynamics, Odoo, Tango Gestión; "Bancos" queda genérico |
+| 3 | Niveles | ✓ Resuelto: video `IXPat3-Y8_Y` |
 | 4 | Confianza / FAQ | Alcance exacto de "tus datos en tu infraestructura" (dónde se alojan por defecto, backups) |
 | 5 | Caso real | Validar que los antes/después sean fieles y no identifiquen a la empresa |
 | 6 | Caso real | Métrica: horas por semana ahorradas en control documental |
