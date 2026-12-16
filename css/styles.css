@@ -6296,6 +6296,161 @@ h2 em {
   }
 }
 
+/* ── HERO V3 en claro: sobrio, para dirección y gerencia ── */
+.hero-v3 {
+  --bg: #fbfaff;
+  background:
+    radial-gradient(800px 560px at 80% 40%, rgba(201, 184, 255, .38), transparent 65%),
+    radial-gradient(600px 460px at 100% 100%, rgba(255, 201, 173, .3), transparent 70%),
+    radial-gradient(520px 420px at 0% 0%, rgba(185, 198, 255, .25), transparent 70%),
+    linear-gradient(180deg, #f8f6ff 0%, #ffffff 100%);
+}
+
+.hero-v3 .hx-floor {
+  background-image: linear-gradient(rgba(20, 26, 61, .06) 1px, transparent 1px), linear-gradient(90deg, rgba(20, 26, 61, .06) 1px, transparent 1px);
+  animation: none;
+  height: 40%;
+}
+
+.hero-v3 .hx-vignette {
+  background: linear-gradient(to bottom, transparent 85%, #fff 100%);
+}
+
+.hero-v3 .hero-title {
+  text-shadow: none;
+}
+
+.hero-v3 .hero-title em {
+  --em-a: #7b4dff;
+  --em-b: #3f55dd;
+  --em-c: #ff7a3d;
+}
+
+.hero-v3 .hero-sub {
+  color: var(--muted);
+}
+
+.hero-v3 .hero-trust {
+  background: rgba(255, 255, 255, .75);
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+
+.hero-v3 .hero-trust p {
+  color: var(--muted);
+}
+
+.hero-v3 .hero-trust strong {
+  color: var(--text);
+}
+
+.hero-v3 .hero-trust img {
+  border-color: #fff;
+  box-shadow: 0 0 0 2px var(--violet);
+}
+
+.hero-v3 .btn-glow::before {
+  background: conic-gradient(from var(--spin), transparent 0 72%, rgba(255, 122, 61, .9) 84%, rgba(123, 77, 255, .7) 94%, transparent 100%);
+  animation-duration: 5s;
+}
+
+.hero-v3 .pill-mono {
+  background: var(--violet-soft);
+  color: var(--violet);
+}
+
+.hero-v3 .hx-core-dot {
+  width: 40px;
+  height: 40px;
+  background: radial-gradient(circle at 35% 30%, #fff, #d9ccff 30%, #7b4dff 70%, #4b30c8);
+  box-shadow: 0 0 0 6px rgba(123, 77, 255, .08), 0 12px 30px -6px rgba(123, 77, 255, .55);
+  animation: breatheL 3.6s ease-in-out infinite;
+}
+
+@keyframes breatheL {
+  50% {
+    transform: scale(1.06);
+    box-shadow: 0 0 0 10px rgba(123, 77, 255, .06), 0 16px 36px -6px rgba(123, 77, 255, .6);
+  }
+}
+
+.hero-v3 .hx-core-ring {
+  border-color: rgba(123, 77, 255, .28);
+}
+
+.hero-v3 .hx-core-ring.r2 {
+  border-color: transparent;
+  border-top-color: rgba(255, 122, 61, .7);
+  border-right-color: rgba(123, 77, 255, .35);
+}
+
+.hero-v3 .hx-core-ring.r3 {
+  border-color: rgba(20, 26, 61, .06);
+  border-left-color: rgba(63, 85, 221, .45);
+}
+
+.hero-v3 .hx-core-lbl {
+  color: var(--violet);
+  background: #fff;
+  border-color: rgba(123, 77, 255, .25);
+  box-shadow: var(--shadow);
+}
+
+/* el registro queda oscuro: un solo acento técnico, como un bloque de código */
+.hero-v3 .hx-trace {
+  background: #12163a;
+  border-color: rgba(20, 26, 61, .2);
+  box-shadow: 0 30px 70px -30px rgba(20, 26, 61, .55);
+}
+
+.hero-v3 .hx-approve {
+  background: rgba(255, 255, 255, .97);
+  color: var(--text);
+  border-color: rgba(224, 138, 0, .35);
+  box-shadow: 0 0 0 4px rgba(224, 138, 0, .06), var(--shadow-lg);
+}
+
+.hero-v3 .hx-ap-ico {
+  background: #fff1d9;
+  color: #a35f00;
+}
+
+.hero-v3 .hx-ap-top span {
+  color: var(--dim);
+}
+
+.hero-v3 .hx-ap-btns span {
+  border-color: var(--line-2);
+  color: var(--muted);
+}
+
+.hero-v3 .hx-ap-btns .yes {
+  color: #fff;
+  border-color: #0e9f62;
+}
+
+.hero-v3 .hx-ap-done {
+  background: var(--green-soft);
+  color: #0b6e45;
+}
+
+.hero-v3 .hx-approve.done {
+  border-color: rgba(14, 159, 98, .35);
+  box-shadow: 0 0 0 4px rgba(14, 159, 98, .06), var(--shadow-lg);
+}
+
+.hero-v3 .hx-tag {
+  color: var(--dim);
+}
+
+.hero-v3 .hx-scroll {
+  border-color: rgba(20, 26, 61, .2);
+}
+
+.hero-v3 .hx-scroll span {
+  background: var(--violet);
+}
+
 /* ── AHORA: datos 2026 ── */
 .ahora {
   --bg: #070a1f;

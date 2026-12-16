@@ -89,12 +89,12 @@
   const approveEl = $('#hxApprove');
 
   const AG = {
-    mail: { label: 'Mails', color: '#5ad1ff' },
-    docs: { label: 'Documentos', color: '#a88bff' },
-    pay: { label: 'Pagos', color: '#ffb547' },
-    board: { label: 'Tablero', color: '#4be3a0' },
-    erp: { label: 'ERP', color: '#7d97ff' },
-    wa: { label: 'WhatsApp', color: '#3fdc85' },
+    mail: { label: 'Mails', color: '#1a8fd6' },
+    docs: { label: 'Documentos', color: '#7b4dff' },
+    pay: { label: 'Pagos', color: '#e08a00' },
+    board: { label: 'Tablero', color: '#0e9f62' },
+    erp: { label: 'ERP', color: '#3f55dd' },
+    wa: { label: 'WhatsApp', color: '#1fa463' },
   };
   const keys = Object.keys(AG);
   keys.forEach((k, i) => { AG[k].phase = (i / keys.length) * Math.PI * 2; });
@@ -125,7 +125,7 @@
     ry = rx * .4;
     humanPos = { x: cx - rx * .82, y: cy - ry - Math.min(64, sr.height * .13) };
     if (!dust.length) {
-      const n = W < 700 ? 38 : 80;
+      const n = W < 700 ? 30 : 60;
       for (let i = 0; i < n; i++) dust.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .18, vy: (Math.random() - .5) * .18, r: Math.random() * 1.3 + .3 });
     }
   }
@@ -160,7 +160,7 @@
       d.x += d.vx; d.y += d.vy;
       if (d.x < 0) d.x = W; if (d.x > W) d.x = 0; if (d.y < 0) d.y = H; if (d.y > H) d.y = 0;
       const near = Math.hypot(d.x - mouse.px, d.y - mouse.py) < 140;
-      ctx.fillStyle = near ? 'rgba(200,185,255,.9)' : 'rgba(170,160,255,.35)';
+      ctx.fillStyle = near ? 'rgba(123,77,255,.55)' : 'rgba(63,85,221,.16)';
       ctx.beginPath(); ctx.arc(d.x, d.y, d.r * (near ? 1.6 : 1), 0, 7); ctx.fill();
     }
     ctx.lineWidth = .6;
@@ -169,7 +169,7 @@
       if (Math.hypot(a.x - mouse.px, a.y - mouse.py) > 170) continue;
       for (let j = i + 1; j < dust.length; j++) {
         const b = dust[j]; const d = Math.hypot(a.x - b.x, a.y - b.y);
-        if (d < 110) { ctx.strokeStyle = `rgba(160,140,255,${.35 * (1 - d / 110)})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+        if (d < 110) { ctx.strokeStyle = `rgba(123,77,255,${.22 * (1 - d / 110)})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
       }
     }
 
@@ -177,11 +177,11 @@
     // órbita
     ctx.save();
     ctx.translate(c.x, c.y);
-    ctx.strokeStyle = 'rgba(160,140,255,.22)';
+    ctx.strokeStyle = 'rgba(20,26,61,.16)';
     ctx.setLineDash([2, 6]);
     ctx.lineDashOffset = -time * .01;
     ctx.beginPath(); ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); ctx.stroke();
-    ctx.strokeStyle = 'rgba(160,140,255,.1)';
+    ctx.strokeStyle = 'rgba(20,26,61,.07)';
     ctx.beginPath(); ctx.ellipse(0, 0, rx * 1.28, ry * 1.28, 0, 0, Math.PI * 2); ctx.stroke();
     ctx.setLineDash([]);
     ctx.restore();
@@ -192,14 +192,14 @@
     // conexiones al orquestador
     for (const n of nodes) {
       const g = ctx.createLinearGradient(c.x, c.y, n.x, n.y);
-      g.addColorStop(0, 'rgba(182,156,255,.05)');
-      g.addColorStop(1, hexA(AG[n.k].color, .28 + n.z * .12));
+      g.addColorStop(0, 'rgba(123,77,255,.06)');
+      g.addColorStop(1, hexA(AG[n.k].color, .3 + n.z * .1));
       ctx.strokeStyle = g; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(c.x, c.y); ctx.lineTo(n.x, n.y); ctx.stroke();
     }
     // conexión a la persona
     const h = humanP();
-    ctx.strokeStyle = humanState === 'wait' ? 'rgba(255,207,90,.55)' : humanState === 'ok' ? 'rgba(75,227,160,.5)' : 'rgba(255,207,90,.2)';
+    ctx.strokeStyle = humanState === 'wait' ? 'rgba(224,138,0,.6)' : humanState === 'ok' ? 'rgba(14,159,98,.55)' : 'rgba(224,138,0,.22)';
     ctx.setLineDash([4, 5]); ctx.lineDashOffset = -time * .02;
     ctx.beginPath(); ctx.moveTo(c.x, c.y); ctx.lineTo(h.x, h.y); ctx.stroke(); ctx.setLineDash([]);
 
@@ -211,14 +211,15 @@
       for (let s = 0; s < 14; s++) {
         const tt = Math.max(0, p.t - s * .018);
         const q = bez(a, b, tt);
-        ctx.fillStyle = hexA(p.color, (1 - s / 14) * .55);
+        ctx.fillStyle = hexA(p.color, (1 - s / 14) * .45);
         ctx.beginPath(); ctx.arc(q.x, q.y, 3.2 * (1 - s / 16), 0, 7); ctx.fill();
       }
       const q = bez(a, b, p.t);
       const glow = ctx.createRadialGradient(q.x, q.y, 0, q.x, q.y, 18);
-      glow.addColorStop(0, hexA(p.color, .9)); glow.addColorStop(1, hexA(p.color, 0));
+      glow.addColorStop(0, hexA(p.color, .45)); glow.addColorStop(1, hexA(p.color, 0));
       ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(q.x, q.y, 18, 0, 7); ctx.fill();
-      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(q.x, q.y, 2.4, 0, 7); ctx.fill();
+      ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(q.x, q.y, 3, 0, 7); ctx.fill();
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(q.x, q.y, 1.3, 0, 7); ctx.fill();
       if (p.t >= 1) { packets.splice(i, 1); p.done && p.done(); if (p.to === 'core') corePulse.v = 1; }
     }
 
@@ -228,23 +229,26 @@
       const s = .78 + (n.z + 1) * .16;
       const alpha = .55 + (n.z + 1) * .22;
       const halo = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, 30 * s);
-      halo.addColorStop(0, hexA(col, .35 * alpha)); halo.addColorStop(1, hexA(col, 0));
+      halo.addColorStop(0, hexA(col, .16 * alpha)); halo.addColorStop(1, hexA(col, 0));
       ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(n.x, n.y, 30 * s, 0, 7); ctx.fill();
-      ctx.fillStyle = `rgba(12,15,40,${.85})`;
+      ctx.fillStyle = '#fff';
       ctx.strokeStyle = hexA(col, alpha);
       ctx.lineWidth = 1.5;
-      ctx.beginPath(); ctx.arc(n.x, n.y, 11 * s, 0, 7); ctx.fill(); ctx.stroke();
+      ctx.shadowColor = 'rgba(20,26,61,.14)'; ctx.shadowBlur = 10; ctx.shadowOffsetY = 3;
+      ctx.beginPath(); ctx.arc(n.x, n.y, 11 * s, 0, 7); ctx.fill();
+      ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+      ctx.stroke();
       ctx.fillStyle = hexA(col, alpha);
       ctx.beginPath(); ctx.arc(n.x, n.y, 4 * s, 0, 7); ctx.fill();
       ctx.font = `500 ${Math.round(11 * s)}px "Geist Mono", ui-monospace, monospace`;
       ctx.textAlign = 'center';
-      ctx.fillStyle = `rgba(230,228,255,${alpha})`;
+      ctx.fillStyle = `rgba(20,26,61,${alpha * .85})`;
       ctx.fillText(AG[n.k].label, n.x, n.y + 26 * s);
     }
 
     // persona que aprueba
     humanPulse += .05;
-    const hc = humanState === 'ok' ? '#4be3a0' : '#ffcf5a';
+    const hc = humanState === 'ok' ? '#0e9f62' : '#e08a00';
     const hr = 14 + (humanState === 'wait' ? Math.sin(humanPulse * 2) * 3 + 3 : 0);
     if (humanState === 'wait') {
       ctx.strokeStyle = hexA(hc, .35 - (humanPulse % 1) * .35);
@@ -252,9 +256,9 @@
       ctx.beginPath(); ctx.arc(h.x, h.y, 14 + (humanPulse % 1) * 26, 0, 7); ctx.stroke();
     }
     const hh = ctx.createRadialGradient(h.x, h.y, 0, h.x, h.y, 40);
-    hh.addColorStop(0, hexA(hc, .4)); hh.addColorStop(1, hexA(hc, 0));
+    hh.addColorStop(0, hexA(hc, .18)); hh.addColorStop(1, hexA(hc, 0));
     ctx.fillStyle = hh; ctx.beginPath(); ctx.arc(h.x, h.y, 40, 0, 7); ctx.fill();
-    ctx.fillStyle = 'rgba(12,15,40,.9)'; ctx.strokeStyle = hc; ctx.lineWidth = 2;
+    ctx.fillStyle = '#fff'; ctx.strokeStyle = hc; ctx.lineWidth = 2;
     ctx.beginPath(); ctx.arc(h.x, h.y, hr, 0, 7); ctx.fill(); ctx.stroke();
     // icono de persona
     ctx.fillStyle = hc;
@@ -267,7 +271,7 @@
 
     // pulso del núcleo (el núcleo se dibuja en el DOM; acá solo la onda)
     if (corePulse.v > 0) {
-      ctx.strokeStyle = `rgba(190,170,255,${corePulse.v * .6})`;
+      ctx.strokeStyle = `rgba(123,77,255,${corePulse.v * .45})`;
       ctx.lineWidth = 2;
       ctx.beginPath(); ctx.arc(c.x, c.y, 40 + (1 - corePulse.v) * 70, 0, 7); ctx.stroke();
       corePulse.v = Math.max(0, corePulse.v - .025);
@@ -329,7 +333,7 @@
     if (!st.from) { addLine(st); go(); return; }
     packets.push({
       from: st.from, to: st.to, t: 0, speed: .016,
-      color: st.to === 'human' ? '#ffcf5a' : st.from === 'human' ? '#4be3a0' : AG[st.from]?.color || '#b69cff',
+      color: st.to === 'human' ? '#e08a00' : st.from === 'human' ? '#0e9f62' : AG[st.from]?.color || '#7b4dff',
       done: () => {
         addLine(st);
         if (st.approval) {
