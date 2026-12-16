@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://www.chardeveloper.com.ar/">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#070a1f">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,18 +101,17 @@
 
   <main id="top">
 
-    <!-- ── HERO ── -->
-    <section class="hero hero-v2">
-      <div class="aurora" aria-hidden="true">
-        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
-      </div>
-      <div class="grid-bg" aria-hidden="true"></div>
+    <!-- ── HERO: centro de control de agentes ── -->
+    <section class="hero hero-v3 dark" id="hero">
+      <canvas class="hx-canvas" id="hxCanvas" aria-hidden="true"></canvas>
+      <div class="hx-floor" aria-hidden="true"></div>
+      <div class="hx-vignette" aria-hidden="true"></div>
 
       <div class="wrap hero-in">
         <div class="hero-copy">
-          <a href="#niveles" class="pill rv">
+          <a href="#ahora" class="pill pill-dark rv">
             <span class="pulse"></span>
-            Agentes de IA para empresas que crecen
+            <span class="pill-mono">2026</span> Agentes de IA para empresas que crecen
             <span class="pill-arrow">→</span>
           </a>
           <h1 class="hero-title split">
@@ -123,11 +122,11 @@
             sus procesos y a poner agentes de IA a trabajar, con trazabilidad y control humano en cada paso.
           </p>
           <div class="hero-ctas rv d3">
-            <a href="https://cal.com/char.developer/15min" class="btn btn-primary btn-lg magnetic" target="_blank"
+            <a href="https://cal.com/char.developer/15min" class="btn btn-primary btn-lg magnetic btn-glow" target="_blank"
               rel="noopener">
               Agendá un diagnóstico <span class="arr">→</span>
             </a>
-            <a href="#niveles" class="btn btn-ghost btn-lg">
+            <a href="#niveles" class="btn btn-ghost btn-lg btn-ghost-dark">
               <span class="play"><svg class="i" width="12" height="12"><use href="#i-steps" /></svg></span>
               ¿En qué nivel está tu empresa?
             </a>
@@ -139,76 +138,101 @@
           </div>
         </div>
 
-        <!-- Oficina de agentes -->
-        <div class="hero-visual rv d2" id="heroVisual">
-          <div class="panel office tilt" id="tilt" role="img"
-            aria-label="Ejemplo ilustrativo: cuatro agentes trabajan en una empresa ficticia. Leen mails, arman carpetas de operación, preparan pagos que una persona aprueba y actualizan el tablero de dirección. Cada acción queda en un registro.">
-            <div class="panel-glow" aria-hidden="true"></div>
-            <div class="panel-head">
-              <div class="panel-title"><span class="live-dot"></span> Operación en vivo</div>
-              <div class="office-co"><span>Importadora del Sur</span><time id="officeClock">14:32</time></div>
-            </div>
-
-            <div class="office-grid" aria-hidden="true">
-              <div class="agents">
-                <article class="agent" data-agent="mail">
-                  <div class="agent-top"><span class="agent-ico"><svg class="i"><use href="#i-mail" /></svg></span>
-                    <strong>Lector de mails</strong></div>
-                  <div class="agent-st"><i class="dot"></i><span class="agent-txt">leyendo 3 mails</span></div>
-                  <div class="agent-bar"><i style="width:60%"></i></div>
-                </article>
-                <article class="agent" data-agent="docs">
-                  <div class="agent-top"><span class="agent-ico"><svg class="i"><use href="#i-folder" /></svg></span>
-                    <strong>Documentación</strong></div>
-                  <div class="agent-st"><i class="dot"></i><span class="agent-txt">armando carpeta de operación
-                      #214</span></div>
-                  <div class="agent-bar"><i style="width:57%"></i></div>
-                </article>
-                <article class="agent" data-agent="pay">
-                  <div class="agent-top"><span class="agent-ico"><svg class="i"><use href="#i-receipt" /></svg></span>
-                    <strong>Gastos y pagos</strong></div>
-                  <div class="agent-st"><i class="dot"></i><span class="agent-txt">validando 2 comprobantes</span></div>
-                  <div class="agent-bar"><i style="width:40%"></i></div>
-                </article>
-                <article class="agent" data-agent="board">
-                  <div class="agent-top"><span class="agent-ico"><svg class="i"><use href="#i-chart" /></svg></span>
-                    <strong>Tablero de dirección</strong></div>
-                  <div class="agent-st"><i class="dot"></i><span class="agent-txt">actualizado hace 1 min</span></div>
-                  <div class="agent-bar"><i style="width:100%"></i></div>
-                </article>
-              </div>
-
-              <div class="log">
-                <div class="log-h"><span>Registro</span><svg class="i"><use href="#i-lock" /></svg></div>
-                <ul class="log-list" id="officeLog">
-                  <li data-a="mail"><time>14:32</time><span><b>Lector de mails</b> leyó la factura A-0098</span></li>
-                  <li data-a="docs"><time>14:31</time><span><b>Documentación</b> archivó el B/L en la #214</span></li>
-                  <li data-a="pay"><time>14:30</time><span><b>Gastos y pagos</b> validó un ticket de Martín</span></li>
-                  <li data-a="board"><time>14:29</time><span><b>Tablero</b> sumó 3 cobros del banco</span></li>
-                </ul>
-              </div>
-            </div>
-            <div class="panel-foot">Ejemplo ilustrativo · datos de una empresa ficticia</div>
+        <!-- Visual: orquestador, agentes y una persona que aprueba -->
+        <div class="hx-stage rv d2" id="hxStage" role="img"
+          aria-label="Ejemplo ilustrativo: un orquestador reparte tareas entre agentes de mails, documentos, pagos, tablero, ERP y WhatsApp. Antes de pagar, una persona aprueba. Cada paso queda registrado.">
+          <div class="hx-core" aria-hidden="true">
+            <span class="hx-core-ring r1"></span><span class="hx-core-ring r2"></span><span class="hx-core-ring r3"></span>
+            <span class="hx-core-dot"></span>
+            <span class="hx-core-lbl">Orquestador</span>
           </div>
 
-          <div class="approve-card" id="approveCard" aria-hidden="true">
-            <div class="ap-h">
-              <span class="ap-ico"><svg class="i"><use href="#i-receipt" /></svg></span>
-              <div><strong>Orden de pago propuesta</strong><span>#OP-1182 · $ 1.240.000 · Transportes Andinos</span>
-              </div>
+          <div class="hx-trace" id="hxTrace" aria-hidden="true">
+            <div class="hx-trace-h">
+              <span class="hx-dots"><i></i><i></i><i></i></span>
+              <span>registro · importadora-del-sur</span>
+              <span class="hx-live"><i></i>en vivo</span>
             </div>
-            <div class="ap-actions">
-              <span class="ap-btn no">Rechazar</span>
-              <span class="ap-btn yes">Aprobar</span>
-            </div>
-            <div class="ap-done"><svg class="i"><use href="#i-check" /></svg> Aprobado por Ana · Administración</div>
+            <ol class="hx-trace-list" id="hxTraceList">
+              <li><time>14:31:52</time><b class="a-docs">documentos</b><span>archivó el B/L en la #213</span></li>
+              <li><time>14:31:58</time><b class="a-board">tablero</b><span>actualizó la caja del día</span></li>
+              <li><time>14:32:01</time><b class="a-log">registro</b><span>evento guardado · #8f3a2b</span></li>
+            </ol>
           </div>
+
+          <div class="hx-approve" id="hxApprove" aria-hidden="true">
+            <div class="hx-ap-top">
+              <span class="hx-ap-ico"><svg class="i"><use href="#i-shield" /></svg></span>
+              <div><strong>Necesita tu aprobación</strong><span>OP-1182 · $ 1.240.000 · Transportes Andinos</span></div>
+            </div>
+            <div class="hx-ap-btns"><span class="no">Rechazar</span><span class="yes">Aprobar</span></div>
+            <div class="hx-ap-done"><svg class="i"><use href="#i-check" /></svg> Aprobado por Ana · Administración</div>
+          </div>
+
+          <span class="hx-tag">Ejemplo ilustrativo · empresa ficticia</span>
+        </div>
+      </div>
+
+      <a href="#ahora" class="hx-scroll" aria-label="Seguir bajando"><span></span></a>
+    </section>
+
+    <!-- ── AHORA: el contexto de diciembre 2026, con fuentes ── -->
+    <section id="ahora" class="sec ahora dark">
+      <div class="ahora-grid-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="sec-head center">
+          <span class="eyebrow rv" data-scramble>Diciembre 2026</span>
+          <h2 class="rv d1 ahora-h">Los agentes ya no son un experimento.<br>El desafío ahora es controlarlos.</h2>
+          <p class="sec-sub rv d2">Lo que muestran los últimos informes del sector, y por qué cambia la forma de trabajar
+            de cualquier empresa.</p>
+        </div>
+
+        <div class="stats">
+          <article class="stat spot rv">
+            <div class="stat-n"><span data-count="76">76</span><i>%</i></div>
+            <p>de lo que producen las empresas con IA ya sale de productos con agentes. <strong>Seis meses antes era
+                38%.</strong></p>
+            <div class="stat-bar" aria-hidden="true"><i class="from" style="--w:38%"></i><i class="to" style="--w:76%"></i></div>
+            <a class="stat-src" href="https://openai.com/index/enterprise-ai-in-2027/" target="_blank" rel="noopener">Fuente: OpenAI, 15/12/2026 ↗</a>
+          </article>
+          <article class="stat spot rv d1">
+            <div class="stat-n"><span data-count="43">43</span><i>%</i></div>
+            <p>de los líderes tecnológicos encuestados dice que su <strong>mayor freno</strong> es la falta de gobierno o
+              de confianza para usar agentes en procesos críticos.</p>
+            <div class="stat-dots" aria-hidden="true" style="--on:43"></div>
+            <a class="stat-src" href="https://retool.com/blog/enterprise-ai-trends-2026" target="_blank" rel="noopener">Fuente: Retool, 08/12/2026 ↗</a>
+          </article>
+          <article class="stat spot rv d2">
+            <div class="stat-n"><span data-count="20">20</span><i>%</i></div>
+            <p>de las sesiones de agentes en empresas <strong>corre sin aprobación humana</strong>. Entre personal no técnico,
+              casi un tercio.</p>
+            <div class="stat-ring" aria-hidden="true" style="--p:20"></div>
+            <a class="stat-src" href="https://www.scworld.com/brief/artificial-intelligence-agents-now-dominate-enterprise-endpoint-activity" target="_blank" rel="noopener">Fuente: SC Media, 14/12/2026 ↗</a>
+          </article>
+        </div>
+
+        <div class="caps rv">
+          <p class="caps-t">Lo que un agente ya puede hacer hoy en tu empresa</p>
+          <ul class="caps-list">
+            <li><code>mail</code> Leer mails y adjuntos, y entender qué piden</li>
+            <li><code>computer-use</code> Usar un sistema como lo haría una persona</li>
+            <li><code>mcp</code> Conectarse a tus herramientas de forma estándar</li>
+            <li><code>multi-agente</code> Trabajar en equipo con otros agentes</li>
+            <li><code>human-in-the-loop</code> Pedir permiso antes de hacer algo importante</li>
+            <li><code>audit-log</code> Dejar registro de cada paso que da</li>
+          </ul>
+        </div>
+
+        <div class="ahora-foot rv">
+          <p>Nosotros trabajamos al revés de ese 20%: <strong>cada agente tiene permisos, deja registro y una persona aprueba
+              lo importante.</strong></p>
+          <a href="#confianza" class="btn btn-ghost btn-ghost-dark">Ver cómo lo controlamos <span class="arr">→</span></a>
         </div>
       </div>
     </section>
 
     <!-- ── INTEGRACIONES ── -->
-    <section class="logos" aria-label="Herramientas con las que trabajamos">
+    <section class="logos logos-dark dark" aria-label="Herramientas con las que trabajamos">
       <p class="logos-t">Trabajamos con lo que ya usás. No hace falta cambiar de sistema.</p>
       <div class="marquee">
         <div class="marquee-track">
@@ -1182,6 +1206,7 @@
 
   <script src="/js/main.js" defer></script>
   <script src="/js/agents.js" defer></script>
+  <script src="/js/future.js" defer></script>
 </body>
 
 </html>
