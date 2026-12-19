@@ -6861,3 +6861,28 @@ h2 em {
   box-shadow: 0 0 10px var(--c);
   filter: saturate(1.3) brightness(1.25);
 }
+
+/* ── MOVIMIENTO (GSAP + Lenis) ── */
+/* las máscaras de línea no cortan la cursiva ni los descendentes */
+.ln-mask {
+  padding: 0 .12em .14em 0;
+  margin: 0 -.12em -.14em 0;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+
+/* método: los pasos que todavía no llegaste quedan en segundo plano */
+.has-motion .v-steps .stp>div {
+  transition: opacity .6s var(--ease);
+}
+
+.has-motion .v-steps .stp:not(.lit)>div {
+  opacity: .38;
+}
