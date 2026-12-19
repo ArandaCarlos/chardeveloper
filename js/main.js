@@ -341,6 +341,7 @@
 
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');
+    modal.inert = false;
     document.body.style.overflow = 'hidden';
     $('#modalClose').focus();
   }
@@ -348,6 +349,7 @@
   function closeModal() {
     modal.classList.remove('open');
     modal.setAttribute('aria-hidden', 'true');
+    modal.inert = true;
     document.body.style.overflow = '';
     if (lastFocus) lastFocus.focus();
   }

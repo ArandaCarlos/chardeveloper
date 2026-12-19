@@ -13,6 +13,10 @@
   gsap.registerPlugin(ScrollTrigger, SplitText);
   const fine = window.matchMedia('(pointer: fine)').matches;
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const afterLoad = fn => { const go = () => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 1500 }) : setTimeout(fn, 200)); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true }); };
+  afterLoad(init);
+
+  function init() {
   document.documentElement.classList.add('has-motion');
 
   /* ── SCROLL SUAVE (solo en computadora) ── */
@@ -102,9 +106,8 @@
 
   /* Recalcula posiciones cuando terminan de cargar fuentes e imágenes */
   // Red de seguridad: nada queda oculto si ya quedó arriba de la pantalla
-  addEventListener('load', () => {
-    ScrollTrigger.refresh();
-    const missed = cards.filter(el => el.getBoundingClientRect().top < innerHeight && getComputedStyle(el).visibility === 'hidden');
-    if (missed.length) reveal(missed);
-  });
+  ScrollTrigger.refresh();
+  const missed = cards.filter(el => el.getBoundingClientRect().top < innerHeight && getComputedStyle(el).visibility === 'hidden');
+  if (missed.length) reveal(missed);
+  }
 })();

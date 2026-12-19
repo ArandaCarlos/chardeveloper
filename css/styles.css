@@ -7105,3 +7105,8 @@ html.lenis body {
 
 /* Menú corto: cada link en una sola línea */
 .nav-links a{white-space:nowrap}
+
+/* Contraste AA para las etiquetas chicas de las demos */
+.cs-tt s,.cs-n,.cs-chrome span,.cs-lbl,.cs-tag,.cv-tag,.cv-q-l,.cv-day,.cv-legend,.cv-input span,.kn-who small,.kn-ans small{color:#5f6480}
+.cs-tt s{text-decoration-color:rgba(95,100,128,.55)}
+.cs-tab.on .cs-n{color:var(--violet)}

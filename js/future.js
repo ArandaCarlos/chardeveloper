@@ -10,6 +10,8 @@
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = window.matchMedia('(pointer: fine)').matches;
+  // Lo pesado arranca cuando la página ya cargó y el navegador está libre
+  const afterLoad = fn => { const go = () => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 1500 }) : setTimeout(fn, 200)); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true }); };
 
   /* ── NAV: cambia de tono sobre secciones oscuras ── */
   const nav = $('#nav');
@@ -111,7 +113,7 @@
   function layout() {
     const hr = hero.getBoundingClientRect();
     const sr = stage.getBoundingClientRect();
-    dpr = Math.min(devicePixelRatio || 1, 2);
+    dpr = Math.min(devicePixelRatio || 1, finePointer ? 2 : 1.5); // en celulares, menos píxeles para el canvas
     W = hr.width; H = hr.height;
     canvas.width = W * dpr; canvas.height = H * dpr;
     canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
@@ -349,16 +351,19 @@
     });
   }
 
+  let odd = false;
   function loop(t) {
-    rot += .0016;
-    drawFrame(t);
     raf = requestAnimationFrame(loop);
+    odd = !odd;
+    if (!finePointer && odd) return; // en celulares alcanza con 30 cuadros por segundo
+    rot += finePointer ? .0016 : .0032;
+    drawFrame(t);
   }
 
-  layout();
-  new ResizeObserver(() => { layout(); if (reduced) drawFrame(0); }).observe(hero);
+  const startLayout = () => { layout(); new ResizeObserver(() => { layout(); if (reduced) drawFrame(0); }).observe(hero); };
 
   if (reduced) {
+    startLayout();
     humanState = 'ok';
     addLine(SCEN[0][3], true); addLine(SCEN[0][4], true); addLine(SCEN[0][5], true);
     approveEl.classList.add('show', 'done');
@@ -383,6 +388,9 @@
     if (should && !running) { running = true; raf = requestAnimationFrame(loop); later(next, 700); }
     if (!should && running) { running = false; cancelAnimationFrame(raf); timers.splice(0).forEach(clearTimeout); packets.length = 0; }
   };
-  new IntersectionObserver(([e]) => { inView = e.isIntersecting; sync(); }, { threshold: .05 }).observe(hero);
-  document.addEventListener('visibilitychange', sync);
+  afterLoad(() => {
+    startLayout();
+    new IntersectionObserver(([e]) => { inView = e.isIntersecting; sync(); }, { threshold: .05 }).observe(hero);
+    document.addEventListener('visibilitychange', sync);
+  });
 })();
