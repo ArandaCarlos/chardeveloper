@@ -56,7 +56,7 @@
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(splitHeadings);
 
   /* ── TARJETAS: aparecen en grupo, escalonadas ── */
-  const cardSel = '.prob, .card, .stat, .caps-list li, .case-c, .stp, .fit-col, .quote, .work, .faq details';
+  const cardSel = '.prob, .card, .stat, .caps-list li, .stp, .quote, .work, .faq details';
   const cards = $$(cardSel).filter(el => !el.closest('.hero'));
   cards.forEach(el => el.classList.remove('rv', 'd1', 'd2', 'd3', 'd4'));
   gsap.set(cards, { autoAlpha: 0, y: 36 });
@@ -78,18 +78,6 @@
     autoAlpha: .25,
     ease: 'none',
     scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true },
-  });
-
-  /* ── CASO REAL: el "antes" se apaga y el "después" toma el lugar ── */
-  $$('.case-c').forEach(c => {
-    const before = c.querySelector('.ba:not(.after)');
-    const after = c.querySelector('.ba.after');
-    const arrow = c.querySelector('.ba-arrow');
-    if (!before || !after) return;
-    gsap.timeline({ scrollTrigger: { trigger: c, start: 'top 80%', end: 'top 40%', scrub: .6 } })
-      .fromTo(before, { opacity: 1 }, { opacity: .45, ease: 'none' }, 0)
-      .fromTo(arrow, { scaleY: 0, scaleX: 0, transformOrigin: '50% 0%' }, { scaleY: 1, scaleX: 1, ease: 'none' }, 0)
-      .fromTo(after, { opacity: .2, x: 24 }, { opacity: 1, x: 0, ease: 'none' }, .1);
   });
 
   /* ── DATOS 2026: la sección acompaña con una leve profundidad ── */

@@ -77,6 +77,7 @@
         <a href="#problemas">Problemas</a>
         <a href="#niveles">Niveles</a>
         <a href="#que-hacemos">Qué hacemos</a>
+        <a href="#conversar">Consultas</a>
         <a href="#confianza">Confianza</a>
         <a href="#metodo">Método</a>
         <a href="/ecommerce">Ecommerce</a>
@@ -92,6 +93,7 @@
     <a href="#problemas">Problemas</a>
     <a href="#niveles">Niveles</a>
     <a href="#que-hacemos">Qué hacemos</a>
+    <a href="#conversar">Consultas</a>
     <a href="#confianza">Confianza</a>
     <a href="#metodo">Método</a>
     <a href="/ecommerce">Ecommerce</a>
@@ -626,6 +628,81 @@
       </div>
     </section>
 
+    <!-- ── HABLÁ CON TU EMPRESA ── -->
+    <section id="conversar" class="sec cv-sec">
+      <div class="wrap">
+        <div class="cv">
+          <div class="cv-copy">
+            <span class="eyebrow rv">Tu empresa, en una conversación</span>
+            <h2 class="rv">Preguntale a tu empresa cómo viene. <em>Te contesta al instante.</em></h2>
+            <p class="sec-sub rv d1">Conectamos un agente a los datos de la empresa y al canal que ya usan:
+              WhatsApp, Teams, Slack o el mail. Cualquier persona del equipo puede escribirle y saber cómo va el mes,
+              consultar un gasto o una operación, o pedir una proyección. Sin abrir sistemas y sin esperar a que
+              alguien arme un informe.</p>
+            <div class="cv-q rv d2" role="group" aria-label="Probá una pregunta">
+              <span class="cv-q-l">Probá una pregunta</span>
+              <button class="on" data-q="0">¿Cómo venimos este mes?</button>
+              <button data-q="1">¿Qué fue el gasto de $ 380.000?</button>
+              <button data-q="2">¿En qué está la operación 508?</button>
+              <button data-q="3">¿Cómo cerramos el trimestre?</button>
+              <button data-q="4">Algo fuera de mi rol</button>
+            </div>
+            <p class="cv-note rv d2"><svg class="i"><use href="#i-shield" /></svg> Cada persona ve solo lo que su rol
+              permite, y cada consulta queda registrada.</p>
+          </div>
+
+          <div class="cv-phone rv d1">
+            <div class="cv-head">
+              <span class="cv-av">N</span>
+              <span><b>Asistente · Norte Logística</b><small id="cvStatus">en línea</small></span>
+            </div>
+            <div class="cv-body" id="cvBody" aria-live="polite">
+              <div class="cv-day">Hoy</div>
+              <div class="cv-msg me">¿Cómo venimos este mes?</div>
+              <div class="cv-msg bot">Diciembre va <b>12% arriba</b> de noviembre: $ 48,2 M facturados contra $ 43,0 M.
+                Margen del 31%. Lo que más creció: fletes internacionales.
+                <span class="cv-chart" aria-hidden="true"><i style="--h:52"></i><i style="--h:61"></i><i
+                    style="--h:58"></i><i style="--h:70"></i><i style="--h:66"></i><i class="hi" style="--h:84"></i></span>
+              </div>
+            </div>
+            <div class="cv-input" aria-hidden="true"><span>Escribí un mensaje</span><i></i></div>
+            <span class="cv-tag">Ejemplo ilustrativo · empresa ficticia</span>
+          </div>
+        </div>
+
+        <!-- Continuidad: el conocimiento se queda -->
+        <div class="kn">
+          <div class="kn-copy">
+            <span class="eyebrow rv">Continuidad</span>
+            <h3 class="kn-h rv">Si alguien se va, <em>el conocimiento se queda.</em></h3>
+            <p class="rv d1">Cada agente conoce el proceso del que se encarga: los pasos, las excepciones y a quién
+              avisar. Cuando alguien se toma vacaciones, cambia de puesto o deja la empresa, quien ocupa su lugar no
+              arranca de cero. El agente lo guía paso a paso desde el primer día.</p>
+            <ul class="kn-list">
+              <li class="rv d1"><b>El proceso queda escrito</b><span>y se actualiza cada vez que cambia.</span></li>
+              <li class="rv d2"><b>Vacaciones y licencias</b><span>sin frenar la operación.</span></li>
+              <li class="rv d3"><b>Inducción guiada</b><span>para quien entra, con el criterio de quien estaba.</span></li>
+            </ul>
+          </div>
+          <div class="kn-card rv d1" id="knCard">
+            <div class="kn-who"><span class="kn-av">S</span><span><b>Sofía</b><small>Pagos · primer día</small></span></div>
+            <div class="kn-ask">Llegó una factura de un proveedor nuevo. ¿Qué hago?</div>
+            <div class="kn-ans">
+              <span class="kn-lbl">Agente de pagos</span>
+              <p>Te guío, son tres pasos:</p>
+              <ol>
+                <li><i></i>Pedile la constancia de CUIT y el CBU. Te dejé el mail armado.</li>
+                <li><i></i>Dalo de alta en Proveedores con esos datos.</li>
+                <li><i></i>Cargá la factura. Por el monto, la aprueba Ana.</li>
+              </ol>
+              <small>Así quedó definido el proceso con Martín, que estaba antes en el puesto.</small>
+            </div>
+            <span class="cv-tag">Ejemplo ilustrativo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ── CONFIANZA ── -->
     <section id="confianza" class="sec agent-sec dark">
       <div class="agent-bg" aria-hidden="true"></div>
@@ -776,45 +853,125 @@
     <!-- ── CASO REAL ── -->
     <section id="caso" class="sec sec-alt">
       <div class="wrap">
-        <div class="sec-head">
-          <span class="eyebrow rv">Caso real</span>
-          <h2 class="rv">Una empresa de comercio exterior, del mail al tablero.</h2>
-          <p class="sec-sub rv d1">Sin nombres, porque la confidencialidad también es parte del trabajo.</p>
+        <div class="sec-head split-head">
+          <div>
+            <span class="eyebrow rv">Caso real</span>
+            <h2 class="rv">Una empresa de comercio exterior, <em>del mail al tablero.</em></h2>
+          </div>
+          <p class="sec-sub rv d1">Cuatro cambios concretos en una misma empresa. Elegí uno para ver cómo funciona
+            hoy. Sin nombres, porque la confidencialidad también es parte del trabajo.</p>
         </div>
         <!-- TODO Carlos: revisar que cada antes/después sea fiel al caso y no identifique a la empresa -->
-        <div class="case">
-          <article class="case-c rv">
-            <span class="tag">Control documental</span>
-            <div class="ba"><span class="ba-k">Antes</span><p>Los documentos de cada operación llegaban por mail y se
-                ordenaban a mano.</p></div>
-            <span class="ba-arrow" aria-hidden="true"></span>
-            <div class="ba after"><span class="ba-k">Después</span><p>Un agente lee los mails, archiva cada documento
-                en su operación y el tablero muestra qué falta.</p></div>
-          </article>
-          <article class="case-c rv d1">
-            <span class="tag">Gastos y pagos</span>
-            <div class="ba"><span class="ba-k">Antes</span><p>Los gastos se aprobaban por WhatsApp y se cargaban
-                después.</p></div>
-            <span class="ba-arrow" aria-hidden="true"></span>
-            <div class="ba after"><span class="ba-k">Después</span><p>Un circuito único: carga, validación, aprobación
-                por rol y orden de pago, todo registrado.</p></div>
-          </article>
-          <article class="case-c rv d2">
-            <span class="tag">Agente en los paneles</span>
-            <div class="ba"><span class="ba-k">Antes</span><p>Para hacer algo había que saber dónde estaba cada
-                cosa.</p></div>
-            <span class="ba-arrow" aria-hidden="true"></span>
-            <div class="ba after"><span class="ba-k">Después</span><p>El equipo le pide acciones al agente dentro del
-                panel, y el agente confirma antes de ejecutar.</p></div>
-          </article>
-          <article class="case-c rv d3">
-            <span class="tag">Tablero de dirección</span>
-            <div class="ba"><span class="ba-k">Antes</span><p>El estado del negocio se armaba a fin de mes.</p></div>
-            <span class="ba-arrow" aria-hidden="true"></span>
-            <div class="ba after"><span class="ba-k">Después</span><p>La dirección ve banco, cuentas corrientes y
-                operaciones al día.</p></div>
-          </article>
+        <div class="cs" id="cs">
+          <div class="cs-tabs" role="tablist" aria-label="Cambios en la empresa">
+            <button class="cs-tab on" role="tab" id="cs-t0" aria-controls="cs-p0" aria-selected="true">
+              <span class="cs-n">01</span>
+              <span class="cs-tt"><b>Control documental</b><s>Los documentos llegaban por mail y se ordenaban a
+                  mano.</s><span>Un agente los archiva en su operación y el tablero muestra qué falta.</span></span>
+              <i class="cs-bar"></i>
+            </button>
+            <button class="cs-tab" role="tab" id="cs-t1" aria-controls="cs-p1" aria-selected="false" tabindex="-1">
+              <span class="cs-n">02</span>
+              <span class="cs-tt"><b>Gastos y pagos</b><s>Los gastos se aprobaban por WhatsApp y se cargaban
+                  después.</s><span>Un circuito único: carga, validación, aprobación por rol y orden de
+                  pago.</span></span>
+              <i class="cs-bar"></i>
+            </button>
+            <button class="cs-tab" role="tab" id="cs-t2" aria-controls="cs-p2" aria-selected="false" tabindex="-1">
+              <span class="cs-n">03</span>
+              <span class="cs-tt"><b>Agente en los paneles</b><s>Para hacer algo había que saber dónde estaba cada
+                  cosa.</s><span>El equipo le pide acciones al agente, y el agente confirma antes de
+                  ejecutar.</span></span>
+              <i class="cs-bar"></i>
+            </button>
+            <button class="cs-tab" role="tab" id="cs-t3" aria-controls="cs-p3" aria-selected="false" tabindex="-1">
+              <span class="cs-n">04</span>
+              <span class="cs-tt"><b>Tablero de dirección</b><s>El estado del negocio se armaba a fin de
+                  mes.</s><span>La dirección ve banco, cuentas corrientes y operaciones al día.</span></span>
+              <i class="cs-bar"></i>
+            </button>
+          </div>
+
+          <div class="cs-stage">
+            <div class="cs-win">
+              <div class="cs-chrome"><i></i><i></i><i></i><span>panel interno</span></div>
+
+              <!-- 01 · documentos -->
+              <div class="cs-p on" role="tabpanel" id="cs-p0" aria-labelledby="cs-t0">
+                <div class="cs-doc">
+                  <div class="cs-inbox">
+                    <span class="cs-lbl">Bandeja de entrada</span>
+                    <div class="cs-mail m1"><b>Despachante</b><span>Factura comercial · Op. 508</span></div>
+                    <div class="cs-mail m2"><b>Naviera</b><span>Bill of lading · Op. 508</span></div>
+                    <div class="cs-mail m3"><b>Proveedor</b><span>Packing list · Op. 508</span></div>
+                  </div>
+                  <div class="cs-flow" aria-hidden="true"><span></span></div>
+                  <div class="cs-folder">
+                    <span class="cs-lbl">Operación 508 · Shanghái → Buenos Aires</span>
+                    <ul>
+                      <li class="d1">Factura comercial <em>archivada</em></li>
+                      <li class="d2">Bill of lading <em>archivado</em></li>
+                      <li class="d3">Packing list <em>archivado</em></li>
+                      <li class="miss">Certificado de origen <em>falta</em></li>
+                    </ul>
+                    <div class="cs-meter"><span>3 de 4 documentos</span><i><b></b></i></div>
+                  </div>
+                </div>
+                <p class="cs-foot">El agente avisó al despachante que falta el certificado de origen.</p>
+              </div>
+
+              <!-- 02 · pagos -->
+              <div class="cs-p" role="tabpanel" id="cs-p1" aria-labelledby="cs-t1" hidden>
+                <div class="cs-pay">
+                  <div class="cs-exp"><span class="cs-lbl">Gasto</span><b>Flete interno · Rosario</b><span>Transportes
+                      Ruta 5 · <strong>$ 480.000</strong></span></div>
+                  <ol class="cs-steps">
+                    <li><i></i><b>Carga</b><span>Lucía · 09:12</span></li>
+                    <li><i></i><b>Validación</b><span>Agente: coincide con la OC</span></li>
+                    <li><i></i><b>Aprobación</b><span>Ana · Administración</span></li>
+                    <li><i></i><b>Orden de pago</b><span>OP-1182 emitida</span></li>
+                  </ol>
+                  <div class="cs-log"><svg class="i"><use href="#i-lock" /></svg> Todo queda en el registro: quién
+                    cargó, quién aprobó y cuándo.</div>
+                </div>
+              </div>
+
+              <!-- 03 · agente en el panel -->
+              <div class="cs-p" role="tabpanel" id="cs-p2" aria-labelledby="cs-t2" hidden>
+                <div class="cs-cmd">
+                  <div class="cs-ask"><span class="cs-lbl">Pedido de Lucía</span><p class="cs-type"
+                      data-text="Generá la orden de pago de la factura 0003-1182."></p></div>
+                  <div class="cs-reply">
+                    <span class="cs-lbl">Agente</span>
+                    <p>Voy a generar una orden de pago por <b>$ 1.240.000</b> a <b>Logística Sur</b>, con vencimiento
+                      el 27/12. ¿Confirmás?</p>
+                    <div class="cs-btns"><span class="cs-yes">Confirmar</span><span>Cancelar</span></div>
+                  </div>
+                  <div class="cs-done"><svg class="i"><use href="#i-check" /></svg> OP-1183 generada · quedó en el
+                    registro</div>
+                </div>
+              </div>
+
+              <!-- 04 · tablero -->
+              <div class="cs-p" role="tabpanel" id="cs-p3" aria-labelledby="cs-t3" hidden>
+                <div class="cs-dash">
+                  <div class="cs-kpi"><span class="cs-lbl">Banco</span><b>$ 86,4 M</b><em class="up">+4,2% semana</em></div>
+                  <div class="cs-kpi"><span class="cs-lbl">Por cobrar</span><b>$ 31,9 M</b><em>12 clientes</em></div>
+                  <div class="cs-kpi"><span class="cs-lbl">Operaciones abiertas</span><b>18</b><em>3 en aduana</em></div>
+                  <div class="cs-chart">
+                    <span class="cs-lbl">Facturación por semana</span>
+                    <div class="cs-bars"><i style="--h:42"></i><i style="--h:55"></i><i style="--h:48"></i><i
+                        style="--h:63"></i><i style="--h:58"></i><i style="--h:71"></i><i style="--h:66"></i><i
+                        style="--h:80"></i></div>
+                  </div>
+                </div>
+                <p class="cs-foot">Actualizado hace 2 minutos, sin que nadie arme una planilla.</p>
+              </div>
+            </div>
+            <span class="cs-tag">Recreación ilustrativa · datos ficticios</span>
+          </div>
         </div>
+
         <!-- Si al lanzar no hay métricas reales, esta fila se oculta entera -->
         <div class="case-metrics rv" id="caseMetrics">
           <div><b class="todo">[TODO Carlos: horas por semana ahorradas en control documental]</b><span>horas por semana
@@ -892,37 +1049,6 @@
       </div>
     </section>
 
-    <!-- ── ENCAJA ── -->
-    <section class="sec sec-alt">
-      <div class="wrap">
-        <div class="sec-head center">
-          <span class="eyebrow rv">Hablemos claro</span>
-          <h2 class="rv">No es para todas las empresas. Y está bien.</h2>
-          <p class="sec-sub rv d1">Preferimos decirte que todavía no te conviene antes que venderte algo que no
-            necesitás.</p>
-        </div>
-        <div class="fit">
-          <div class="fit-col yes rv">
-            <h3><span>✓</span> Te va a servir si…</h3>
-            <ul>
-              <li>Tu equipo repite las mismas tareas todos los días</li>
-              <li>Gran parte de la operación pasa por mails y planillas de Excel</li>
-              <li>Hay información clave que depende de una sola persona</li>
-              <li>Querés avanzar rápido, pero con orden y control</li>
-            </ul>
-          </div>
-          <div class="fit-col no rv d1">
-            <h3><span>–</span> Quizás todavía no, si…</h3>
-            <ul>
-              <li>Buscás reemplazar a todo tu equipo: los agentes sacan lo repetitivo, el criterio sigue siendo de las
-                personas</li>
-              <li>Una herramienta estándar ya te resuelve el problema: te la vamos a recomendar</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ── ¿VENDÉS ONLINE? ── -->
     <section class="sec sec-tight">
       <div class="wrap">
@@ -961,19 +1087,6 @@
           </div>
           <p class="sec-sub rv d1">El problema, cómo lo pensamos y cómo quedó. Preferimos mostrarte algo
             funcionando antes que explicarte lo que se podría hacer.</p>
-        </div>
-
-        <div class="videos">
-          <div class="yt rv" data-yt="" data-title="Video 1">
-            <span class="yt-play"><svg class="i"><use href="#i-play" /></svg></span>
-            <span class="yt-t">Cómo trabaja un agente con aprobación humana</span>
-            <span class="todo">[TODO Carlos: link del video de YouTube]</span>
-          </div>
-          <div class="yt rv d1" data-yt="" data-title="Video 2">
-            <span class="yt-play"><svg class="i"><use href="#i-play" /></svg></span>
-            <span class="yt-t">Del mail a la carpeta de operación, sin tocar nada</span>
-            <span class="todo">[TODO Carlos: link del video de YouTube]</span>
-          </div>
         </div>
 
         <div class="work-grid">
@@ -1038,6 +1151,13 @@
             agente.</p>
         </div>
         <div class="faq rv d1">
+          <details>
+            <summary>¿Es para mi empresa?</summary>
+            <p>Te va a servir si tu equipo repite las mismas tareas todos los días, si gran parte de la operación
+              pasa por mails y planillas, o si hay información clave que depende de una sola persona. Si buscás
+              reemplazar a todo tu equipo, no es para vos: los agentes sacan lo repetitivo y el criterio sigue siendo
+              de las personas. Y si una herramienta estándar ya te resuelve el problema, te la vamos a recomendar.</p>
+          </details>
           <details>
             <summary>¿Los agentes reemplazan a mi equipo?</summary>
             <p>No. Se encargan de lo repetitivo, como leer mails, cargar datos o armar carpetas, para que tu equipo
@@ -1211,6 +1331,7 @@
   <script src="/js/main.js" defer></script>
   <script src="/js/agents.js" defer></script>
   <script src="/js/future.js" defer></script>
+  <script src="/js/demos.js" defer></script>
   <script src="/js/motion.js" defer></script>
 </body>
 
